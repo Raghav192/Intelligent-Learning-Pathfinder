@@ -1,0 +1,2257 @@
+user_id,age_group,prior_experience,learning_goal,topic_interest,name
+user_1,25-34,Beginner,Upskill in Current Role,accounting,John Jackson
+user_2,45-54,Beginner,Hobby,accounting,Susan Thompson
+user_3,25-34,Expert in another field,Upskill in Current Role,accounting,Jennifer Miller
+user_4,35-44,Beginner,Hobby,accounting,Richard Sanchez
+user_5,25-34,Intermediate,Career Change,accounting,Robert Taylor
+user_6,25-34,Beginner,Academic Credit,accounting,Anthony Jackson
+user_7,25-34,Intermediate,Upskill in Current Role,accounting,Daniel Thomas
+user_8,25-34,Beginner,Upskill in Current Role,accounting,Daniel Lee
+user_9,35-44,Beginner,Upskill in Current Role,accounting,Lisa Martin
+user_10,25-34,Beginner,Career Change,accounting,James Lee
+user_11,35-44,Intermediate,Career Change,accounting,William Taylor
+user_12,35-44,Intermediate,Career Change,accounting,John Anderson
+user_13,45-54,Intermediate,Career Change,accounting,John Lewis
+user_14,35-44,Intermediate,Upskill in Current Role,accounting,Robert Harris
+user_15,25-34,Advanced,Upskill in Current Role,accounting,Anthony Wilson
+user_16,35-44,Beginner,Upskill in Current Role,accounting,Ashley Jackson
+user_17,35-44,Beginner,Upskill in Current Role,accounting,Robert Smith
+user_18,25-34,Beginner,Academic Credit,accounting,James Johnson
+user_19,25-34,Intermediate,Career Change,accounting,Charles Clark
+user_20,55+,Beginner,Career Change,accounting,David Brown
+user_21,45-54,Beginner,Upskill in Current Role,accounting,Elizabeth Perez
+user_22,25-34,Intermediate,Career Change,accounting,Patricia Miller
+user_23,25-34,Beginner,Career Change,accounting,William Thomas
+user_24,35-44,Beginner,Upskill in Current Role,accounting,Daniel Sanchez
+user_25,55+,Expert in another field,Career Change,accounting,Christopher Jackson
+user_26,35-44,Beginner,Career Change,accounting,Betty Brown
+user_27,35-44,Beginner,Career Change,accounting,Betty White
+user_28,35-44,Intermediate,Career Change,accounting,James Moore
+user_29,25-34,Beginner,Academic Credit,accounting,David Martin
+user_30,45-54,Intermediate,Upskill in Current Role,accounting,John Johnson
+user_31,35-44,Intermediate,Career Change,accounting,Jennifer Robinson
+user_32,25-34,Intermediate,Career Change,accounting,Matthew Brown
+user_33,35-44,Intermediate,Career Change,accounting,Ashley Thomas
+user_34,25-34,Advanced,Academic Credit,accounting,Mark Lopez
+user_35,45-54,Beginner,Career Change,accounting,Patricia Anderson
+user_36,35-44,Intermediate,Career Change,accounting,Daniel Johnson
+user_37,35-44,Intermediate,Career Change,accounting,John Wilson
+user_38,35-44,Beginner,Career Change,accounting,Karen Moore
+user_39,45-54,Expert in another field,Upskill in Current Role,accounting,Richard Martinez
+user_40,25-34,Beginner,Career Change,accounting,Barbara Miller
+user_41,25-34,Intermediate,Upskill in Current Role,accounting,Barbara Miller
+user_42,25-34,Beginner,Career Change,accounting,James Clark
+user_43,35-44,Expert in another field,Career Change,accounting,Jennifer Perez
+user_44,35-44,Beginner,Upskill in Current Role,accounting,Lisa Miller
+user_45,25-34,Expert in another field,Career Change,accounting,Christopher Martinez
+user_46,45-54,Beginner,Career Change,accounting,Anthony Jackson
+user_47,25-34,Beginner,Upskill in Current Role,accounting,Betty Hernandez
+user_48,25-34,Beginner,Career Change,accounting,Sarah Jones
+user_49,35-44,Beginner,Career Change,accounting,Robert Hernandez
+user_50,25-34,Beginner,Career Change,accounting,Susan Johnson
+user_51,25-34,Beginner,Upskill in Current Role,api_development,Matthew Harris
+user_52,55+,Beginner,Upskill in Current Role,api_development,Elizabeth Martin
+user_53,35-44,Intermediate,Upskill in Current Role,api_development,Christopher Garcia
+user_54,35-44,Beginner,Hobby,api_development,Barbara Hernandez
+user_55,25-34,Beginner,Academic Credit,api_development,Mark Wilson
+user_56,35-44,Beginner,Academic Credit,api_development,Elizabeth Robinson
+user_57,55+,Beginner,Career Change,api_development,John Brown
+user_58,55+,Beginner,Upskill in Current Role,api_development,Michael Rodriguez
+user_59,25-34,Intermediate,Career Change,api_development,Jessica Ramirez
+user_60,55+,Intermediate,Career Change,api_development,Robert Brown
+user_61,35-44,Beginner,Upskill in Current Role,api_development,Jessica Jones
+user_62,45-54,Beginner,Upskill in Current Role,api_development,Robert Moore
+user_63,45-54,Beginner,Career Change,api_development,William Miller
+user_64,25-34,Beginner,Career Change,api_development,Richard Robinson
+user_65,45-54,Beginner,Career Change,api_development,Mark Jackson
+user_66,45-54,Advanced,Career Change,api_development,Patricia Martinez
+user_67,35-44,Beginner,Upskill in Current Role,api_development,Jennifer Thomas
+user_68,35-44,Beginner,Upskill in Current Role,api_development,Mary Martin
+user_69,35-44,Expert in another field,Career Change,api_development,David Thomas
+user_70,35-44,Beginner,Career Change,api_development,Michael Thompson
+user_71,35-44,Intermediate,Career Change,api_development,Anthony Lewis
+user_72,35-44,Intermediate,Career Change,api_development,Jennifer Ramirez
+user_73,35-44,Expert in another field,Career Change,api_development,Sandra Jones
+user_74,35-44,Intermediate,Career Change,api_development,Joseph Garcia
+user_75,25-34,Beginner,Upskill in Current Role,api_development,Mary Garcia
+user_76,45-54,Intermediate,Career Change,api_development,Matthew Thompson
+user_77,25-34,Expert in another field,Career Change,api_development,James Thompson
+user_78,25-34,Beginner,Career Change,api_development,Susan Perez
+user_79,35-44,Expert in another field,Career Change,api_development,Barbara Wilson
+user_80,35-44,Expert in another field,Hobby,api_development,Nancy Hernandez
+user_81,25-34,Intermediate,Career Change,api_development,Christopher Lopez
+user_82,35-44,Beginner,Career Change,api_development,William Robinson
+user_83,25-34,Beginner,Career Change,api_development,Patricia Taylor
+user_84,35-44,Intermediate,Career Change,api_development,John Lee
+user_85,45-54,Intermediate,Career Change,api_development,James Robinson
+user_86,45-54,Beginner,Career Change,api_development,Matthew Martin
+user_87,55+,Intermediate,Hobby,api_development,Susan Gonzales
+user_88,35-44,Beginner,Upskill in Current Role,api_development,Charles Rodriguez
+user_89,35-44,Beginner,Career Change,api_development,Mary Jackson
+user_90,25-34,Advanced,Career Change,api_development,Matthew Moore
+user_91,25-34,Expert in another field,Hobby,api_development,Joseph Davis
+user_92,25-34,Intermediate,Hobby,api_development,James Martin
+user_93,25-34,Expert in another field,Career Change,api_development,Barbara Lewis
+user_94,45-54,Intermediate,Career Change,api_development,Michael Smith
+user_95,55+,Advanced,Career Change,api_development,Nancy Brown
+user_96,25-34,Beginner,Hobby,api_development,Richard Moore
+user_97,45-54,Beginner,Career Change,api_development,Susan Rodriguez
+user_98,45-54,Expert in another field,Academic Credit,api_development,Thomas Thompson
+user_99,55+,Intermediate,Career Change,api_development,Joseph Williams
+user_100,35-44,Intermediate,Upskill in Current Role,api_development,Susan Brown
+user_101,25-34,Intermediate,Career Change,artificialintelligence,James Robinson
+user_102,45-54,Beginner,Hobby,artificialintelligence,Anthony Davis
+user_103,45-54,Expert in another field,Upskill in Current Role,artificialintelligence,Joseph Moore
+user_104,25-34,Beginner,Career Change,artificialintelligence,Patricia Smith
+user_105,55+,Intermediate,Academic Credit,artificialintelligence,William Clark
+user_106,45-54,Intermediate,Career Change,artificialintelligence,Susan Lee
+user_107,25-34,Expert in another field,Career Change,artificialintelligence,Thomas Jones
+user_108,25-34,Beginner,Career Change,artificialintelligence,Robert Gonzales
+user_109,55+,Beginner,Career Change,artificialintelligence,Mark Hernandez
+user_110,35-44,Expert in another field,Career Change,artificialintelligence,Sandra Martin
+user_111,35-44,Beginner,Career Change,artificialintelligence,Richard Miller
+user_112,45-54,Expert in another field,Career Change,artificialintelligence,Richard Lewis
+user_113,45-54,Intermediate,Academic Credit,artificialintelligence,Christopher Lewis
+user_114,55+,Intermediate,Career Change,artificialintelligence,Thomas Hernandez
+user_115,25-34,Intermediate,Upskill in Current Role,artificialintelligence,Nancy White
+user_116,35-44,Beginner,Upskill in Current Role,artificialintelligence,Charles Robinson
+user_117,35-44,Beginner,Upskill in Current Role,artificialintelligence,Karen Thompson
+user_118,35-44,Beginner,Career Change,artificialintelligence,Elizabeth Lewis
+user_119,35-44,Beginner,Hobby,artificialintelligence,Joseph Wilson
+user_120,35-44,Intermediate,Upskill in Current Role,artificialintelligence,Nancy Ramirez
+user_121,35-44,Intermediate,Upskill in Current Role,artificialintelligence,Michael Taylor
+user_122,35-44,Expert in another field,Career Change,artificialintelligence,Susan Brown
+user_123,25-34,Beginner,Upskill in Current Role,artificialintelligence,Daniel Robinson
+user_124,55+,Intermediate,Career Change,artificialintelligence,Mark Lee
+user_125,25-34,Beginner,Academic Credit,artificialintelligence,Richard Hernandez
+user_126,55+,Intermediate,Career Change,artificialintelligence,Mark Wilson
+user_127,25-34,Beginner,Upskill in Current Role,artificialintelligence,James Lewis
+user_128,25-34,Beginner,Upskill in Current Role,artificialintelligence,Daniel Johnson
+user_129,35-44,Intermediate,Career Change,artificialintelligence,Joseph Robinson
+user_130,55+,Beginner,Upskill in Current Role,artificialintelligence,Matthew Moore
+user_131,55+,Beginner,Hobby,artificialintelligence,Jessica Robinson
+user_132,45-54,Beginner,Career Change,artificialintelligence,Joseph Wilson
+user_133,25-34,Intermediate,Career Change,artificialintelligence,Jennifer Thompson
+user_134,25-34,Intermediate,Upskill in Current Role,artificialintelligence,David Brown
+user_135,35-44,Expert in another field,Hobby,artificialintelligence,Karen Harris
+user_136,25-34,Beginner,Upskill in Current Role,artificialintelligence,Karen Jones
+user_137,45-54,Intermediate,Career Change,artificialintelligence,Sarah Lewis
+user_138,25-34,Intermediate,Upskill in Current Role,artificialintelligence,William Sanchez
+user_139,25-34,Beginner,Upskill in Current Role,artificialintelligence,Jessica Brown
+user_140,25-34,Intermediate,Career Change,artificialintelligence,Linda Hernandez
+user_141,35-44,Intermediate,Academic Credit,artificialintelligence,Sandra Moore
+user_142,45-54,Beginner,Career Change,artificialintelligence,Daniel Thompson
+user_143,45-54,Intermediate,Career Change,artificialintelligence,Anthony Hernandez
+user_144,45-54,Expert in another field,Career Change,artificialintelligence,David Ramirez
+user_145,25-34,Beginner,Career Change,artificialintelligence,Elizabeth Harris
+user_146,45-54,Intermediate,Career Change,artificialintelligence,Matthew Davis
+user_147,25-34,Beginner,Hobby,artificialintelligence,Lisa Gonzales
+user_148,45-54,Intermediate,Hobby,artificialintelligence,Patricia Wilson
+user_149,25-34,Intermediate,Hobby,artificialintelligence,Sarah Smith
+user_150,25-34,Expert in another field,Career Change,artificialintelligence,Barbara Williams
+user_151,45-54,Intermediate,Hobby,ar_vr,Susan Rodriguez
+user_152,45-54,Intermediate,Career Change,ar_vr,James White
+user_153,35-44,Intermediate,Career Change,ar_vr,Charles Davis
+user_154,35-44,Beginner,Upskill in Current Role,ar_vr,Jessica Miller
+user_155,35-44,Intermediate,Hobby,ar_vr,Jessica White
+user_156,25-34,Intermediate,Hobby,ar_vr,Lisa Lewis
+user_157,55+,Intermediate,Hobby,ar_vr,Patricia Hernandez
+user_158,25-34,Beginner,Career Change,ar_vr,Daniel Lee
+user_159,25-34,Beginner,Career Change,ar_vr,Susan White
+user_160,25-34,Beginner,Career Change,ar_vr,Richard Garcia
+user_161,35-44,Beginner,Career Change,ar_vr,Thomas Thompson
+user_162,45-54,Beginner,Career Change,ar_vr,John Moore
+user_163,55+,Beginner,Career Change,ar_vr,Patricia Jones
+user_164,35-44,Intermediate,Career Change,ar_vr,Mary White
+user_165,45-54,Advanced,Career Change,ar_vr,Robert Thompson
+user_166,55+,Intermediate,Career Change,ar_vr,Mary Harris
+user_167,35-44,Beginner,Upskill in Current Role,ar_vr,Elizabeth Anderson
+user_168,25-34,Beginner,Upskill in Current Role,ar_vr,Linda Brown
+user_169,45-54,Expert in another field,Upskill in Current Role,ar_vr,Christopher Miller
+user_170,35-44,Beginner,Career Change,ar_vr,Jessica Lopez
+user_171,25-34,Intermediate,Career Change,ar_vr,Matthew Perez
+user_172,55+,Expert in another field,Hobby,ar_vr,William Lewis
+user_173,35-44,Beginner,Career Change,ar_vr,James Wilson
+user_174,25-34,Expert in another field,Upskill in Current Role,ar_vr,William Lopez
+user_175,35-44,Beginner,Career Change,ar_vr,Matthew Ramirez
+user_176,25-34,Beginner,Upskill in Current Role,ar_vr,Nancy Moore
+user_177,25-34,Intermediate,Career Change,ar_vr,Charles Lopez
+user_178,45-54,Beginner,Career Change,ar_vr,Jessica Ramirez
+user_179,25-34,Beginner,Career Change,ar_vr,Michael Hernandez
+user_180,25-34,Intermediate,Career Change,ar_vr,Ashley Garcia
+user_181,25-34,Beginner,Career Change,ar_vr,Richard Harris
+user_182,25-34,Expert in another field,Career Change,ar_vr,Richard Rodriguez
+user_183,55+,Intermediate,Career Change,ar_vr,John Lopez
+user_184,25-34,Intermediate,Career Change,ar_vr,Jennifer Taylor
+user_185,45-54,Beginner,Upskill in Current Role,ar_vr,Susan Martinez
+user_186,55+,Intermediate,Career Change,ar_vr,Betty Thompson
+user_187,25-34,Beginner,Upskill in Current Role,ar_vr,Joseph Jackson
+user_188,35-44,Beginner,Upskill in Current Role,ar_vr,Matthew Martin
+user_189,35-44,Beginner,Upskill in Current Role,ar_vr,William Smith
+user_190,25-34,Intermediate,Career Change,ar_vr,Sarah Anderson
+user_191,45-54,Intermediate,Hobby,ar_vr,Thomas Johnson
+user_192,35-44,Intermediate,Career Change,ar_vr,David Lee
+user_193,45-54,Beginner,Career Change,ar_vr,Ashley Brown
+user_194,35-44,Beginner,Upskill in Current Role,ar_vr,Patricia Davis
+user_195,45-54,Beginner,Academic Credit,ar_vr,Jennifer Perez
+user_196,25-34,Beginner,Career Change,ar_vr,Charles Jones
+user_197,45-54,Intermediate,Career Change,ar_vr,James Anderson
+user_198,35-44,Intermediate,Upskill in Current Role,ar_vr,Thomas Wilson
+user_199,35-44,Beginner,Career Change,ar_vr,Nancy Garcia
+user_200,55+,Expert in another field,Academic Credit,ar_vr,Jessica Lewis
+user_201,25-34,Beginner,Career Change,bigdata,Matthew Lewis
+user_202,35-44,Beginner,Upskill in Current Role,bigdata,Michael Johnson
+user_203,45-54,Intermediate,Career Change,bigdata,Jessica Jackson
+user_204,25-34,Beginner,Career Change,bigdata,Linda Ramirez
+user_205,25-34,Beginner,Upskill in Current Role,bigdata,Matthew Williams
+user_206,25-34,Beginner,Hobby,bigdata,Jessica Perez
+user_207,25-34,Expert in another field,Career Change,bigdata,Michael Gonzales
+user_208,35-44,Intermediate,Career Change,bigdata,Thomas Lee
+user_209,35-44,Intermediate,Career Change,bigdata,Karen Smith
+user_210,25-34,Beginner,Upskill in Current Role,bigdata,Karen Lee
+user_211,55+,Advanced,Career Change,bigdata,Mary Thompson
+user_212,45-54,Intermediate,Career Change,bigdata,Mary Hernandez
+user_213,25-34,Beginner,Career Change,bigdata,Lisa Rodriguez
+user_214,25-34,Beginner,Career Change,bigdata,James Jackson
+user_215,25-34,Beginner,Career Change,bigdata,Susan Jackson
+user_216,25-34,Intermediate,Career Change,bigdata,Linda Robinson
+user_217,45-54,Beginner,Career Change,bigdata,Mary Anderson
+user_218,25-34,Beginner,Career Change,bigdata,Betty Ramirez
+user_219,45-54,Expert in another field,Career Change,bigdata,Patricia Ramirez
+user_220,35-44,Intermediate,Career Change,bigdata,Betty Williams
+user_221,25-34,Beginner,Career Change,bigdata,Matthew Williams
+user_222,25-34,Expert in another field,Career Change,bigdata,Nancy Lee
+user_223,55+,Intermediate,Career Change,bigdata,Ashley Lee
+user_224,45-54,Intermediate,Career Change,bigdata,Sandra Perez
+user_225,45-54,Beginner,Hobby,bigdata,Betty Harris
+user_226,25-34,Expert in another field,Career Change,bigdata,Jessica Sanchez
+user_227,35-44,Expert in another field,Career Change,bigdata,Jessica Anderson
+user_228,25-34,Intermediate,Hobby,bigdata,Elizabeth Jackson
+user_229,45-54,Beginner,Career Change,bigdata,Michael Taylor
+user_230,35-44,Beginner,Upskill in Current Role,bigdata,Robert Lee
+user_231,55+,Expert in another field,Career Change,bigdata,Christopher Taylor
+user_232,35-44,Expert in another field,Upskill in Current Role,bigdata,John Lopez
+user_233,35-44,Beginner,Career Change,bigdata,Michael Williams
+user_234,55+,Expert in another field,Career Change,bigdata,John Williams
+user_235,25-34,Expert in another field,Career Change,bigdata,Richard Thompson
+user_236,25-34,Intermediate,Career Change,bigdata,Nancy Davis
+user_237,45-54,Beginner,Academic Credit,bigdata,Linda Clark
+user_238,35-44,Advanced,Career Change,bigdata,Karen Harris
+user_239,25-34,Intermediate,Career Change,bigdata,Linda Miller
+user_240,25-34,Beginner,Career Change,bigdata,Anthony Gonzales
+user_241,35-44,Intermediate,Career Change,bigdata,Ashley Thomas
+user_242,35-44,Intermediate,Hobby,bigdata,Susan Williams
+user_243,45-54,Expert in another field,Career Change,bigdata,Lisa Hernandez
+user_244,35-44,Beginner,Career Change,bigdata,William Clark
+user_245,35-44,Beginner,Upskill in Current Role,bigdata,Richard Jackson
+user_246,25-34,Beginner,Career Change,bigdata,Sarah Taylor
+user_247,35-44,Intermediate,Career Change,bigdata,Sandra Perez
+user_248,35-44,Beginner,Career Change,bigdata,Thomas Thomas
+user_249,35-44,Advanced,Upskill in Current Role,bigdata,Linda Smith
+user_250,35-44,Beginner,Career Change,bigdata,Matthew Robinson
+user_251,35-44,Beginner,Career Change,blockchain,Ashley Garcia
+user_252,35-44,Intermediate,Career Change,blockchain,Barbara Robinson
+user_253,35-44,Expert in another field,Upskill in Current Role,blockchain,Sandra Moore
+user_254,25-34,Expert in another field,Career Change,blockchain,Sarah Thompson
+user_255,35-44,Intermediate,Career Change,blockchain,Lisa Miller
+user_256,45-54,Beginner,Career Change,blockchain,Linda Lewis
+user_257,35-44,Beginner,Career Change,blockchain,Jennifer Lewis
+user_258,35-44,Beginner,Career Change,blockchain,William Thomas
+user_259,25-34,Beginner,Career Change,blockchain,Robert Miller
+user_260,25-34,Beginner,Hobby,blockchain,Mary Williams
+user_261,25-34,Beginner,Career Change,blockchain,Daniel Garcia
+user_262,25-34,Expert in another field,Career Change,blockchain,John Jones
+user_263,45-54,Intermediate,Academic Credit,blockchain,William Hernandez
+user_264,35-44,Beginner,Career Change,blockchain,Barbara Moore
+user_265,45-54,Beginner,Career Change,blockchain,Anthony Ramirez
+user_266,25-34,Intermediate,Career Change,blockchain,Ashley Rodriguez
+user_267,35-44,Intermediate,Career Change,blockchain,Mary Taylor
+user_268,55+,Beginner,Career Change,blockchain,Mary Moore
+user_269,45-54,Beginner,Career Change,blockchain,Daniel Miller
+user_270,25-34,Intermediate,Upskill in Current Role,blockchain,Anthony Thompson
+user_271,35-44,Beginner,Hobby,blockchain,Patricia Harris
+user_272,45-54,Expert in another field,Hobby,blockchain,Nancy Harris
+user_273,25-34,Beginner,Career Change,blockchain,John Harris
+user_274,25-34,Expert in another field,Career Change,blockchain,Michael Jackson
+user_275,45-54,Intermediate,Upskill in Current Role,blockchain,William Lee
+user_276,45-54,Beginner,Career Change,blockchain,Karen Williams
+user_277,55+,Expert in another field,Career Change,blockchain,Richard Martin
+user_278,25-34,Expert in another field,Career Change,blockchain,Karen Lopez
+user_279,25-34,Intermediate,Career Change,blockchain,Linda Perez
+user_280,45-54,Beginner,Upskill in Current Role,blockchain,Karen Johnson
+user_281,35-44,Beginner,Upskill in Current Role,blockchain,Joseph Gonzales
+user_282,25-34,Beginner,Career Change,blockchain,Mary Garcia
+user_283,25-34,Intermediate,Upskill in Current Role,blockchain,Michael Brown
+user_284,25-34,Beginner,Academic Credit,blockchain,Linda Thompson
+user_285,45-54,Beginner,Career Change,blockchain,Matthew Brown
+user_286,55+,Beginner,Career Change,blockchain,William Wilson
+user_287,35-44,Intermediate,Career Change,blockchain,Daniel Robinson
+user_288,25-34,Beginner,Career Change,blockchain,Lisa Davis
+user_289,55+,Beginner,Career Change,blockchain,David Garcia
+user_290,45-54,Beginner,Hobby,blockchain,Elizabeth Robinson
+user_291,35-44,Beginner,Career Change,blockchain,Matthew Robinson
+user_292,45-54,Expert in another field,Upskill in Current Role,blockchain,Sandra Harris
+user_293,35-44,Beginner,Upskill in Current Role,blockchain,Jennifer Jones
+user_294,35-44,Expert in another field,Hobby,blockchain,Richard Martin
+user_295,45-54,Beginner,Hobby,blockchain,James Williams
+user_296,25-34,Expert in another field,Hobby,blockchain,Mark Anderson
+user_297,45-54,Beginner,Career Change,blockchain,Sandra Taylor
+user_298,45-54,Expert in another field,Upskill in Current Role,blockchain,Michael Anderson
+user_299,35-44,Beginner,Academic Credit,blockchain,Charles Lee
+user_300,25-34,Intermediate,Hobby,blockchain,Christopher Thomas
+user_301,25-34,Advanced,Upskill in Current Role,businessintelligence,Daniel Rodriguez
+user_302,45-54,Intermediate,Upskill in Current Role,businessintelligence,William Lewis
+user_303,35-44,Intermediate,Career Change,businessintelligence,Ashley Robinson
+user_304,25-34,Beginner,Hobby,businessintelligence,Matthew Smith
+user_305,25-34,Expert in another field,Career Change,businessintelligence,Linda Thompson
+user_306,25-34,Beginner,Upskill in Current Role,businessintelligence,Jessica Thomas
+user_307,45-54,Expert in another field,Career Change,businessintelligence,Linda Sanchez
+user_308,25-34,Intermediate,Upskill in Current Role,businessintelligence,Daniel Martinez
+user_309,55+,Intermediate,Career Change,businessintelligence,Barbara Williams
+user_310,45-54,Beginner,Career Change,businessintelligence,Mark Brown
+user_311,25-34,Beginner,Career Change,businessintelligence,Charles Wilson
+user_312,55+,Beginner,Upskill in Current Role,businessintelligence,Sarah White
+user_313,35-44,Expert in another field,Upskill in Current Role,businessintelligence,John Smith
+user_314,35-44,Expert in another field,Career Change,businessintelligence,Mark Rodriguez
+user_315,25-34,Intermediate,Career Change,businessintelligence,Jessica Garcia
+user_316,35-44,Beginner,Upskill in Current Role,businessintelligence,Betty Jackson
+user_317,25-34,Beginner,Hobby,businessintelligence,Ashley Perez
+user_318,45-54,Intermediate,Upskill in Current Role,businessintelligence,Susan Lewis
+user_319,45-54,Intermediate,Academic Credit,businessintelligence,Ashley Taylor
+user_320,35-44,Beginner,Upskill in Current Role,businessintelligence,David Wilson
+user_321,45-54,Intermediate,Upskill in Current Role,businessintelligence,Karen Rodriguez
+user_322,45-54,Intermediate,Upskill in Current Role,businessintelligence,Charles Rodriguez
+user_323,35-44,Beginner,Career Change,businessintelligence,Karen Gonzales
+user_324,55+,Intermediate,Career Change,businessintelligence,Richard Jones
+user_325,25-34,Beginner,Hobby,businessintelligence,Linda Jones
+user_326,35-44,Beginner,Career Change,businessintelligence,Anthony Anderson
+user_327,35-44,Beginner,Upskill in Current Role,businessintelligence,Jennifer Jones
+user_328,25-34,Beginner,Upskill in Current Role,businessintelligence,Matthew Williams
+user_329,35-44,Intermediate,Career Change,businessintelligence,Betty Martinez
+user_330,25-34,Beginner,Career Change,businessintelligence,Anthony Jones
+user_331,25-34,Expert in another field,Upskill in Current Role,businessintelligence,David Martin
+user_332,25-34,Beginner,Academic Credit,businessintelligence,Thomas Thomas
+user_333,35-44,Intermediate,Career Change,businessintelligence,Daniel Brown
+user_334,35-44,Beginner,Upskill in Current Role,businessintelligence,Jessica Ramirez
+user_335,55+,Beginner,Hobby,businessintelligence,Sarah Smith
+user_336,25-34,Beginner,Upskill in Current Role,businessintelligence,Jessica Wilson
+user_337,55+,Intermediate,Upskill in Current Role,businessintelligence,Lisa White
+user_338,35-44,Expert in another field,Career Change,businessintelligence,James Miller
+user_339,25-34,Intermediate,Career Change,businessintelligence,Mark Rodriguez
+user_340,35-44,Beginner,Career Change,businessintelligence,Mary Jones
+user_341,25-34,Beginner,Career Change,businessintelligence,John Clark
+user_342,35-44,Expert in another field,Career Change,businessintelligence,William Harris
+user_343,55+,Intermediate,Upskill in Current Role,businessintelligence,Jennifer White
+user_344,45-54,Beginner,Upskill in Current Role,businessintelligence,Thomas Lee
+user_345,45-54,Expert in another field,Hobby,businessintelligence,Mark Thompson
+user_346,45-54,Beginner,Career Change,businessintelligence,Joseph Rodriguez
+user_347,25-34,Beginner,Career Change,businessintelligence,Elizabeth Brown
+user_348,25-34,Beginner,Career Change,businessintelligence,Sarah Jones
+user_349,55+,Intermediate,Career Change,businessintelligence,Ashley Moore
+user_350,25-34,Beginner,Career Change,businessintelligence,Jennifer Jones
+user_351,25-34,Beginner,Career Change,cloudcomputing,Richard Garcia
+user_352,35-44,Beginner,Upskill in Current Role,cloudcomputing,Charles Harris
+user_353,25-34,Intermediate,Upskill in Current Role,cloudcomputing,Betty White
+user_354,25-34,Beginner,Upskill in Current Role,cloudcomputing,Anthony Taylor
+user_355,25-34,Expert in another field,Career Change,cloudcomputing,Thomas Jones
+user_356,35-44,Intermediate,Career Change,cloudcomputing,Elizabeth Lewis
+user_357,35-44,Expert in another field,Upskill in Current Role,cloudcomputing,Mark Thompson
+user_358,45-54,Beginner,Upskill in Current Role,cloudcomputing,Lisa Taylor
+user_359,35-44,Beginner,Upskill in Current Role,cloudcomputing,Patricia White
+user_360,35-44,Beginner,Career Change,cloudcomputing,Matthew Rodriguez
+user_361,25-34,Expert in another field,Academic Credit,cloudcomputing,Daniel Miller
+user_362,45-54,Beginner,Upskill in Current Role,cloudcomputing,Lisa Thomas
+user_363,45-54,Beginner,Upskill in Current Role,cloudcomputing,Karen Thompson
+user_364,35-44,Beginner,Upskill in Current Role,cloudcomputing,Ashley White
+user_365,45-54,Beginner,Career Change,cloudcomputing,Patricia Moore
+user_366,55+,Beginner,Career Change,cloudcomputing,John Robinson
+user_367,25-34,Beginner,Career Change,cloudcomputing,Charles White
+user_368,55+,Beginner,Career Change,cloudcomputing,Linda Harris
+user_369,25-34,Expert in another field,Hobby,cloudcomputing,John Jackson
+user_370,25-34,Beginner,Career Change,cloudcomputing,Betty White
+user_371,55+,Expert in another field,Career Change,cloudcomputing,Joseph Williams
+user_372,45-54,Expert in another field,Hobby,cloudcomputing,Thomas Smith
+user_373,35-44,Intermediate,Upskill in Current Role,cloudcomputing,William Hernandez
+user_374,35-44,Beginner,Hobby,cloudcomputing,Elizabeth Jackson
+user_375,45-54,Intermediate,Career Change,cloudcomputing,Karen Davis
+user_376,45-54,Expert in another field,Career Change,cloudcomputing,Daniel Martin
+user_377,25-34,Intermediate,Upskill in Current Role,cloudcomputing,Mark Miller
+user_378,25-34,Intermediate,Career Change,cloudcomputing,Elizabeth Jones
+user_379,25-34,Beginner,Career Change,cloudcomputing,Sarah Lewis
+user_380,45-54,Beginner,Hobby,cloudcomputing,Sandra Martinez
+user_381,25-34,Expert in another field,Career Change,cloudcomputing,Thomas Lewis
+user_382,35-44,Beginner,Upskill in Current Role,cloudcomputing,Anthony Harris
+user_383,45-54,Beginner,Academic Credit,cloudcomputing,Jennifer Perez
+user_384,25-34,Intermediate,Career Change,cloudcomputing,James Martinez
+user_385,35-44,Intermediate,Career Change,cloudcomputing,Ashley Ramirez
+user_386,35-44,Expert in another field,Career Change,cloudcomputing,Anthony Wilson
+user_387,35-44,Beginner,Career Change,cloudcomputing,Thomas Perez
+user_388,45-54,Intermediate,Career Change,cloudcomputing,Thomas Anderson
+user_389,35-44,Intermediate,Career Change,cloudcomputing,Susan Miller
+user_390,35-44,Beginner,Career Change,cloudcomputing,Richard Hernandez
+user_391,35-44,Beginner,Career Change,cloudcomputing,Elizabeth White
+user_392,25-34,Intermediate,Career Change,cloudcomputing,Thomas Davis
+user_393,35-44,Intermediate,Hobby,cloudcomputing,Ashley Wilson
+user_394,35-44,Beginner,Career Change,cloudcomputing,Susan Wilson
+user_395,25-34,Beginner,Academic Credit,cloudcomputing,John Thomas
+user_396,25-34,Beginner,Upskill in Current Role,cloudcomputing,Barbara Johnson
+user_397,35-44,Expert in another field,Career Change,cloudcomputing,Christopher Robinson
+user_398,35-44,Expert in another field,Career Change,cloudcomputing,Lisa Thomas
+user_399,25-34,Beginner,Career Change,cloudcomputing,Thomas Lee
+user_400,45-54,Intermediate,Career Change,cloudcomputing,Patricia White
+user_401,25-34,Beginner,Upskill in Current Role,computervision,Thomas Taylor
+user_402,25-34,Beginner,Career Change,computervision,Lisa Miller
+user_403,45-54,Intermediate,Career Change,computervision,Linda Moore
+user_404,25-34,Intermediate,Academic Credit,computervision,Daniel Gonzales
+user_405,25-34,Expert in another field,Career Change,computervision,Jessica Taylor
+user_406,55+,Beginner,Career Change,computervision,Mark Johnson
+user_407,35-44,Expert in another field,Career Change,computervision,William Brown
+user_408,25-34,Expert in another field,Career Change,computervision,Christopher Garcia
+user_409,45-54,Beginner,Career Change,computervision,Robert Hernandez
+user_410,25-34,Intermediate,Career Change,computervision,Daniel Smith
+user_411,45-54,Expert in another field,Career Change,computervision,Elizabeth Martinez
+user_412,25-34,Intermediate,Career Change,computervision,Thomas Williams
+user_413,45-54,Expert in another field,Career Change,computervision,Charles Anderson
+user_414,25-34,Expert in another field,Upskill in Current Role,computervision,Michael Thomas
+user_415,45-54,Intermediate,Career Change,computervision,James Lee
+user_416,45-54,Beginner,Career Change,computervision,Charles Robinson
+user_417,55+,Intermediate,Career Change,computervision,Charles White
+user_418,25-34,Intermediate,Career Change,computervision,Susan Lewis
+user_419,45-54,Beginner,Academic Credit,computervision,Michael Lopez
+user_420,35-44,Intermediate,Career Change,computervision,Richard Thomas
+user_421,45-54,Beginner,Career Change,computervision,Anthony Martinez
+user_422,35-44,Expert in another field,Career Change,computervision,Elizabeth Jones
+user_423,25-34,Intermediate,Hobby,computervision,James Rodriguez
+user_424,35-44,Beginner,Upskill in Current Role,computervision,James Miller
+user_425,35-44,Beginner,Career Change,computervision,Mark Harris
+user_426,35-44,Intermediate,Career Change,computervision,Charles Harris
+user_427,45-54,Beginner,Upskill in Current Role,computervision,Richard Harris
+user_428,45-54,Expert in another field,Career Change,computervision,Michael Harris
+user_429,25-34,Intermediate,Career Change,computervision,David Anderson
+user_430,25-34,Intermediate,Career Change,computervision,Nancy Robinson
+user_431,35-44,Advanced,Upskill in Current Role,computervision,Jessica Thompson
+user_432,35-44,Beginner,Career Change,computervision,Matthew Anderson
+user_433,25-34,Beginner,Academic Credit,computervision,David Moore
+user_434,45-54,Beginner,Upskill in Current Role,computervision,Jessica Williams
+user_435,35-44,Advanced,Career Change,computervision,Anthony Lewis
+user_436,35-44,Expert in another field,Career Change,computervision,Christopher Martinez
+user_437,55+,Beginner,Upskill in Current Role,computervision,Jennifer Lewis
+user_438,35-44,Intermediate,Upskill in Current Role,computervision,Karen Clark
+user_439,35-44,Intermediate,Career Change,computervision,John Davis
+user_440,25-34,Expert in another field,Career Change,computervision,Mary Taylor
+user_441,45-54,Expert in another field,Career Change,computervision,Joseph Clark
+user_442,55+,Beginner,Career Change,computervision,Anthony Lewis
+user_443,55+,Beginner,Career Change,computervision,Anthony Smith
+user_444,25-34,Beginner,Career Change,computervision,Joseph Gonzales
+user_445,45-54,Expert in another field,Upskill in Current Role,computervision,Nancy Ramirez
+user_446,45-54,Beginner,Upskill in Current Role,computervision,Mary Jones
+user_447,25-34,Beginner,Career Change,computervision,Betty Anderson
+user_448,35-44,Advanced,Academic Credit,computervision,Nancy Martin
+user_449,25-34,Intermediate,Career Change,computervision,Charles Johnson
+user_450,45-54,Beginner,Upskill in Current Role,computervision,David Miller
+user_451,35-44,Intermediate,Upskill in Current Role,cpp,Christopher Clark
+user_452,25-34,Intermediate,Upskill in Current Role,cpp,Joseph Thompson
+user_453,25-34,Beginner,Hobby,cpp,David Brown
+user_454,35-44,Expert in another field,Upskill in Current Role,cpp,Karen Hernandez
+user_455,25-34,Beginner,Upskill in Current Role,cpp,Betty Clark
+user_456,35-44,Beginner,Upskill in Current Role,cpp,Sandra Martinez
+user_457,25-34,Intermediate,Academic Credit,cpp,James Smith
+user_458,25-34,Beginner,Academic Credit,cpp,Jennifer Lewis
+user_459,45-54,Beginner,Upskill in Current Role,cpp,Lisa Harris
+user_460,25-34,Intermediate,Career Change,cpp,David Perez
+user_461,25-34,Intermediate,Upskill in Current Role,cpp,Barbara Sanchez
+user_462,25-34,Intermediate,Career Change,cpp,Sandra Garcia
+user_463,35-44,Intermediate,Upskill in Current Role,cpp,Karen Davis
+user_464,45-54,Expert in another field,Career Change,cpp,Karen Sanchez
+user_465,35-44,Beginner,Career Change,cpp,Jessica Miller
+user_466,35-44,Beginner,Career Change,cpp,James Johnson
+user_467,25-34,Expert in another field,Upskill in Current Role,cpp,William Harris
+user_468,25-34,Beginner,Career Change,cpp,Mark Harris
+user_469,35-44,Intermediate,Upskill in Current Role,cpp,Charles Williams
+user_470,45-54,Beginner,Academic Credit,cpp,Mark Brown
+user_471,35-44,Beginner,Upskill in Current Role,cpp,Mark Davis
+user_472,45-54,Beginner,Career Change,cpp,David Lee
+user_473,45-54,Intermediate,Upskill in Current Role,cpp,Michael Thompson
+user_474,45-54,Intermediate,Career Change,cpp,Sandra Moore
+user_475,35-44,Expert in another field,Career Change,cpp,Mark Taylor
+user_476,55+,Intermediate,Career Change,cpp,Charles Gonzales
+user_477,45-54,Expert in another field,Career Change,cpp,Richard Sanchez
+user_478,25-34,Intermediate,Upskill in Current Role,cpp,Barbara Jackson
+user_479,25-34,Beginner,Hobby,cpp,Thomas Sanchez
+user_480,55+,Beginner,Career Change,cpp,Nancy Hernandez
+user_481,45-54,Beginner,Upskill in Current Role,cpp,Lisa White
+user_482,25-34,Expert in another field,Hobby,cpp,James Hernandez
+user_483,55+,Beginner,Upskill in Current Role,cpp,Linda Jackson
+user_484,55+,Intermediate,Upskill in Current Role,cpp,Nancy Thomas
+user_485,25-34,Beginner,Upskill in Current Role,cpp,Jennifer Lewis
+user_486,25-34,Beginner,Hobby,cpp,Anthony Davis
+user_487,35-44,Beginner,Career Change,cpp,Joseph Taylor
+user_488,55+,Intermediate,Career Change,cpp,Linda Jackson
+user_489,25-34,Beginner,Career Change,cpp,Lisa Thomas
+user_490,35-44,Beginner,Career Change,cpp,Thomas White
+user_491,45-54,Beginner,Hobby,cpp,Matthew Lee
+user_492,45-54,Expert in another field,Upskill in Current Role,cpp,Mark Moore
+user_493,45-54,Beginner,Career Change,cpp,Matthew Lewis
+user_494,25-34,Expert in another field,Academic Credit,cpp,Michael Garcia
+user_495,25-34,Intermediate,Career Change,cpp,Anthony Lopez
+user_496,45-54,Beginner,Career Change,cpp,William Jones
+user_497,25-34,Expert in another field,Career Change,cpp,William Perez
+user_498,25-34,Beginner,Career Change,cpp,Susan Gonzales
+user_499,25-34,Intermediate,Upskill in Current Role,cpp,Jessica Lopez
+user_500,35-44,Beginner,Upskill in Current Role,cpp,Lisa Thompson
+user_501,45-54,Beginner,Hobby,cybersecurity,Nancy Lewis
+user_502,45-54,Beginner,Upskill in Current Role,cybersecurity,Christopher Rodriguez
+user_503,45-54,Beginner,Hobby,cybersecurity,Michael Jones
+user_504,35-44,Beginner,Career Change,cybersecurity,Ashley Thomas
+user_505,25-34,Beginner,Upskill in Current Role,cybersecurity,Susan Gonzales
+user_506,25-34,Intermediate,Career Change,cybersecurity,Barbara Ramirez
+user_507,25-34,Beginner,Career Change,cybersecurity,James Perez
+user_508,25-34,Intermediate,Upskill in Current Role,cybersecurity,Thomas Moore
+user_509,35-44,Beginner,Career Change,cybersecurity,James Davis
+user_510,25-34,Beginner,Upskill in Current Role,cybersecurity,Christopher Johnson
+user_511,25-34,Expert in another field,Career Change,cybersecurity,Jessica Brown
+user_512,25-34,Beginner,Academic Credit,cybersecurity,Charles Clark
+user_513,25-34,Intermediate,Upskill in Current Role,cybersecurity,Jessica Gonzales
+user_514,45-54,Intermediate,Career Change,cybersecurity,Elizabeth Rodriguez
+user_515,25-34,Beginner,Career Change,cybersecurity,Christopher Ramirez
+user_516,25-34,Beginner,Hobby,cybersecurity,Elizabeth Perez
+user_517,35-44,Beginner,Career Change,cybersecurity,Jennifer Jones
+user_518,35-44,Beginner,Hobby,cybersecurity,John Martin
+user_519,45-54,Beginner,Academic Credit,cybersecurity,Susan Martin
+user_520,35-44,Beginner,Upskill in Current Role,cybersecurity,Patricia Rodriguez
+user_521,45-54,Expert in another field,Hobby,cybersecurity,Thomas White
+user_522,55+,Beginner,Career Change,cybersecurity,Lisa Wilson
+user_523,55+,Intermediate,Career Change,cybersecurity,David Anderson
+user_524,25-34,Expert in another field,Upskill in Current Role,cybersecurity,Patricia Williams
+user_525,25-34,Beginner,Career Change,cybersecurity,Mary Robinson
+user_526,25-34,Expert in another field,Career Change,cybersecurity,Daniel Harris
+user_527,25-34,Intermediate,Career Change,cybersecurity,Mark Martinez
+user_528,35-44,Beginner,Career Change,cybersecurity,Betty Thompson
+user_529,55+,Beginner,Upskill in Current Role,cybersecurity,Sandra Anderson
+user_530,45-54,Beginner,Upskill in Current Role,cybersecurity,Matthew Moore
+user_531,35-44,Expert in another field,Career Change,cybersecurity,Betty Brown
+user_532,25-34,Beginner,Upskill in Current Role,cybersecurity,Betty Davis
+user_533,25-34,Intermediate,Career Change,cybersecurity,Joseph Ramirez
+user_534,35-44,Intermediate,Career Change,cybersecurity,Barbara Jones
+user_535,25-34,Beginner,Hobby,cybersecurity,Richard Miller
+user_536,55+,Beginner,Hobby,cybersecurity,Matthew Thompson
+user_537,25-34,Intermediate,Hobby,cybersecurity,Thomas Wilson
+user_538,35-44,Intermediate,Hobby,cybersecurity,Michael Anderson
+user_539,45-54,Beginner,Upskill in Current Role,cybersecurity,Elizabeth Thomas
+user_540,35-44,Beginner,Academic Credit,cybersecurity,Elizabeth Jones
+user_541,25-34,Beginner,Career Change,cybersecurity,Ashley Harris
+user_542,35-44,Expert in another field,Career Change,cybersecurity,Robert Davis
+user_543,55+,Beginner,Upskill in Current Role,cybersecurity,Christopher Martinez
+user_544,35-44,Expert in another field,Upskill in Current Role,cybersecurity,Betty Gonzales
+user_545,25-34,Beginner,Career Change,cybersecurity,Betty Gonzales
+user_546,45-54,Beginner,Career Change,cybersecurity,Mark Perez
+user_547,25-34,Intermediate,Career Change,cybersecurity,Charles Martinez
+user_548,25-34,Intermediate,Hobby,cybersecurity,Betty Lopez
+user_549,35-44,Beginner,Upskill in Current Role,cybersecurity,Nancy Robinson
+user_550,25-34,Beginner,Upskill in Current Role,cybersecurity,Mary Harris
+user_551,25-34,Beginner,Career Change,dataengineering,Ashley Davis
+user_552,25-34,Beginner,Career Change,dataengineering,Charles Anderson
+user_553,35-44,Intermediate,Hobby,dataengineering,Linda Sanchez
+user_554,25-34,Intermediate,Career Change,dataengineering,Thomas Jones
+user_555,25-34,Intermediate,Career Change,dataengineering,Michael Anderson
+user_556,25-34,Advanced,Career Change,dataengineering,Betty Wilson
+user_557,25-34,Intermediate,Career Change,dataengineering,Richard Miller
+user_558,25-34,Beginner,Career Change,dataengineering,William Rodriguez
+user_559,25-34,Beginner,Career Change,dataengineering,Anthony Miller
+user_560,45-54,Beginner,Career Change,dataengineering,Jennifer Clark
+user_561,45-54,Beginner,Career Change,dataengineering,Jennifer Jones
+user_562,35-44,Beginner,Career Change,dataengineering,Patricia Williams
+user_563,55+,Beginner,Hobby,dataengineering,Patricia Harris
+user_564,25-34,Beginner,Upskill in Current Role,dataengineering,Betty Hernandez
+user_565,55+,Beginner,Career Change,dataengineering,Christopher Clark
+user_566,35-44,Beginner,Career Change,dataengineering,Christopher Lee
+user_567,35-44,Intermediate,Career Change,dataengineering,Linda Martinez
+user_568,35-44,Expert in another field,Upskill in Current Role,dataengineering,Matthew Johnson
+user_569,25-34,Expert in another field,Upskill in Current Role,dataengineering,Barbara Thomas
+user_570,55+,Intermediate,Career Change,dataengineering,Richard White
+user_571,35-44,Beginner,Upskill in Current Role,dataengineering,Patricia Thompson
+user_572,45-54,Beginner,Career Change,dataengineering,Ashley Garcia
+user_573,25-34,Intermediate,Academic Credit,dataengineering,Anthony Williams
+user_574,25-34,Intermediate,Upskill in Current Role,dataengineering,Sarah Perez
+user_575,35-44,Expert in another field,Career Change,dataengineering,Sarah Lee
+user_576,25-34,Beginner,Career Change,dataengineering,Mark Harris
+user_577,45-54,Beginner,Hobby,dataengineering,Elizabeth Jones
+user_578,45-54,Beginner,Career Change,dataengineering,Michael Taylor
+user_579,25-34,Expert in another field,Upskill in Current Role,dataengineering,Richard Williams
+user_580,45-54,Intermediate,Career Change,dataengineering,Robert Sanchez
+user_581,25-34,Advanced,Career Change,dataengineering,Thomas Wilson
+user_582,45-54,Beginner,Career Change,dataengineering,Charles Miller
+user_583,35-44,Intermediate,Career Change,dataengineering,Patricia Lopez
+user_584,25-34,Beginner,Career Change,dataengineering,Mark Jones
+user_585,45-54,Beginner,Upskill in Current Role,dataengineering,Richard Clark
+user_586,45-54,Intermediate,Hobby,dataengineering,Barbara Perez
+user_587,45-54,Beginner,Hobby,dataengineering,Michael Taylor
+user_588,25-34,Beginner,Career Change,dataengineering,William Clark
+user_589,25-34,Beginner,Upskill in Current Role,dataengineering,Thomas Clark
+user_590,35-44,Intermediate,Upskill in Current Role,dataengineering,Daniel Miller
+user_591,45-54,Beginner,Career Change,dataengineering,Karen Robinson
+user_592,25-34,Beginner,Upskill in Current Role,dataengineering,Nancy Jones
+user_593,25-34,Beginner,Career Change,dataengineering,Mark Garcia
+user_594,35-44,Intermediate,Career Change,dataengineering,Jennifer Ramirez
+user_595,35-44,Beginner,Career Change,dataengineering,Joseph Thomas
+user_596,45-54,Beginner,Career Change,dataengineering,Susan Martinez
+user_597,55+,Advanced,Upskill in Current Role,dataengineering,Matthew Lee
+user_598,55+,Intermediate,Career Change,dataengineering,Betty Gonzales
+user_599,25-34,Intermediate,Career Change,dataengineering,Nancy Martinez
+user_600,45-54,Beginner,Hobby,dataengineering,Linda Clark
+user_601,35-44,Expert in another field,Career Change,datascience,Susan Martin
+user_602,25-34,Advanced,Upskill in Current Role,datascience,Barbara Brown
+user_603,55+,Beginner,Upskill in Current Role,datascience,Jennifer Martin
+user_604,25-34,Advanced,Upskill in Current Role,datascience,Matthew Williams
+user_605,25-34,Advanced,Career Change,datascience,Mark Davis
+user_606,55+,Beginner,Academic Credit,datascience,Barbara Thompson
+user_607,25-34,Beginner,Upskill in Current Role,datascience,Richard Perez
+user_608,35-44,Beginner,Career Change,datascience,Anthony Jackson
+user_609,25-34,Expert in another field,Career Change,datascience,Barbara Thomas
+user_610,45-54,Beginner,Career Change,datascience,Charles Harris
+user_611,25-34,Expert in another field,Career Change,datascience,John White
+user_612,35-44,Beginner,Career Change,datascience,Susan Davis
+user_613,35-44,Intermediate,Career Change,datascience,Sarah Harris
+user_614,55+,Beginner,Career Change,datascience,Charles Wilson
+user_615,55+,Beginner,Career Change,datascience,Ashley Gonzales
+user_616,25-34,Intermediate,Upskill in Current Role,datascience,Charles White
+user_617,25-34,Intermediate,Upskill in Current Role,datascience,Matthew Gonzales
+user_618,55+,Intermediate,Career Change,datascience,Jessica Thompson
+user_619,25-34,Expert in another field,Upskill in Current Role,datascience,Matthew Harris
+user_620,55+,Beginner,Career Change,datascience,Thomas Thompson
+user_621,45-54,Beginner,Career Change,datascience,Richard Perez
+user_622,45-54,Intermediate,Hobby,datascience,Christopher Smith
+user_623,55+,Intermediate,Career Change,datascience,Karen Williams
+user_624,55+,Beginner,Career Change,datascience,William Clark
+user_625,45-54,Intermediate,Career Change,datascience,Nancy Anderson
+user_626,45-54,Expert in another field,Career Change,datascience,Patricia White
+user_627,35-44,Beginner,Upskill in Current Role,datascience,Elizabeth Williams
+user_628,55+,Intermediate,Career Change,datascience,Karen Thomas
+user_629,55+,Expert in another field,Career Change,datascience,Ashley Garcia
+user_630,35-44,Expert in another field,Career Change,datascience,Robert Hernandez
+user_631,35-44,Expert in another field,Career Change,datascience,Anthony Perez
+user_632,25-34,Beginner,Upskill in Current Role,datascience,Thomas Martin
+user_633,45-54,Beginner,Career Change,datascience,Susan Davis
+user_634,45-54,Beginner,Career Change,datascience,Mary White
+user_635,45-54,Expert in another field,Upskill in Current Role,datascience,Christopher Smith
+user_636,45-54,Beginner,Career Change,datascience,Joseph Wilson
+user_637,35-44,Intermediate,Career Change,datascience,Nancy Hernandez
+user_638,35-44,Intermediate,Career Change,datascience,Charles Lopez
+user_639,45-54,Beginner,Hobby,datascience,Nancy Rodriguez
+user_640,45-54,Expert in another field,Career Change,datascience,Karen Hernandez
+user_641,45-54,Expert in another field,Upskill in Current Role,datascience,Sandra Thompson
+user_642,25-34,Beginner,Hobby,datascience,Mark Taylor
+user_643,35-44,Beginner,Upskill in Current Role,datascience,Elizabeth Garcia
+user_644,35-44,Advanced,Career Change,datascience,Thomas Jones
+user_645,25-34,Beginner,Career Change,datascience,Thomas Miller
+user_646,25-34,Beginner,Upskill in Current Role,datascience,Mark Sanchez
+user_647,25-34,Beginner,Career Change,datascience,Karen Garcia
+user_648,25-34,Beginner,Career Change,datascience,Joseph Clark
+user_649,25-34,Beginner,Upskill in Current Role,datascience,Christopher Williams
+user_650,25-34,Beginner,Career Change,datascience,Linda Harris
+user_651,55+,Beginner,Academic Credit,devops,Linda Gonzales
+user_652,35-44,Beginner,Hobby,devops,Elizabeth Martinez
+user_653,35-44,Beginner,Hobby,devops,Linda Smith
+user_654,25-34,Beginner,Career Change,devops,Susan Taylor
+user_655,45-54,Intermediate,Career Change,devops,Daniel Davis
+user_656,25-34,Beginner,Hobby,devops,Charles Rodriguez
+user_657,25-34,Expert in another field,Hobby,devops,Lisa Lewis
+user_658,35-44,Intermediate,Career Change,devops,Joseph Harris
+user_659,25-34,Beginner,Career Change,devops,Sandra Martin
+user_660,35-44,Beginner,Career Change,devops,Sarah Smith
+user_661,25-34,Expert in another field,Career Change,devops,John Harris
+user_662,25-34,Intermediate,Career Change,devops,Daniel Sanchez
+user_663,55+,Beginner,Hobby,devops,Susan Smith
+user_664,25-34,Beginner,Upskill in Current Role,devops,William Hernandez
+user_665,55+,Advanced,Career Change,devops,Betty Davis
+user_666,45-54,Intermediate,Career Change,devops,Susan Martin
+user_667,25-34,Beginner,Career Change,devops,Linda White
+user_668,25-34,Intermediate,Career Change,devops,Richard Perez
+user_669,25-34,Beginner,Career Change,devops,Matthew Taylor
+user_670,25-34,Intermediate,Upskill in Current Role,devops,Jennifer Gonzales
+user_671,35-44,Intermediate,Career Change,devops,Elizabeth Williams
+user_672,25-34,Intermediate,Career Change,devops,Barbara Rodriguez
+user_673,25-34,Beginner,Career Change,devops,Elizabeth Brown
+user_674,25-34,Intermediate,Career Change,devops,Matthew Thompson
+user_675,25-34,Beginner,Academic Credit,devops,William Lee
+user_676,25-34,Expert in another field,Career Change,devops,Anthony Lee
+user_677,25-34,Intermediate,Upskill in Current Role,devops,Jennifer Lewis
+user_678,45-54,Intermediate,Career Change,devops,Jessica Lopez
+user_679,25-34,Beginner,Hobby,devops,Jessica Harris
+user_680,35-44,Intermediate,Career Change,devops,Robert Rodriguez
+user_681,35-44,Intermediate,Academic Credit,devops,David Garcia
+user_682,35-44,Beginner,Upskill in Current Role,devops,William Lopez
+user_683,35-44,Intermediate,Upskill in Current Role,devops,Lisa Jackson
+user_684,25-34,Intermediate,Hobby,devops,Mary Harris
+user_685,25-34,Intermediate,Career Change,devops,Patricia Anderson
+user_686,25-34,Beginner,Upskill in Current Role,devops,Richard Miller
+user_687,45-54,Beginner,Career Change,devops,Charles Martinez
+user_688,25-34,Intermediate,Career Change,devops,Thomas Sanchez
+user_689,55+,Beginner,Academic Credit,devops,Mary Lewis
+user_690,25-34,Beginner,Career Change,devops,Elizabeth Rodriguez
+user_691,35-44,Beginner,Career Change,devops,Anthony Harris
+user_692,25-34,Beginner,Career Change,devops,Matthew Moore
+user_693,25-34,Intermediate,Career Change,devops,Lisa Martinez
+user_694,45-54,Expert in another field,Upskill in Current Role,devops,Mary Ramirez
+user_695,55+,Beginner,Academic Credit,devops,Barbara Jones
+user_696,45-54,Intermediate,Career Change,devops,John Hernandez
+user_697,35-44,Intermediate,Career Change,devops,Lisa Sanchez
+user_698,25-34,Advanced,Upskill in Current Role,devops,Jennifer Hernandez
+user_699,55+,Beginner,Upskill in Current Role,devops,Karen Robinson
+user_700,25-34,Beginner,Career Change,devops,Sarah Moore
+user_701,25-34,Beginner,Career Change,digitalmarketing,Matthew Thomas
+user_702,45-54,Expert in another field,Upskill in Current Role,digitalmarketing,James Rodriguez
+user_703,55+,Intermediate,Career Change,digitalmarketing,Mary Sanchez
+user_704,35-44,Beginner,Upskill in Current Role,digitalmarketing,Joseph Perez
+user_705,35-44,Beginner,Upskill in Current Role,digitalmarketing,Richard Lewis
+user_706,55+,Intermediate,Career Change,digitalmarketing,Mary Rodriguez
+user_707,45-54,Intermediate,Career Change,digitalmarketing,Ashley Moore
+user_708,35-44,Beginner,Hobby,digitalmarketing,Daniel Garcia
+user_709,25-34,Beginner,Upskill in Current Role,digitalmarketing,David Davis
+user_710,25-34,Beginner,Career Change,digitalmarketing,Christopher Robinson
+user_711,35-44,Intermediate,Career Change,digitalmarketing,Jennifer Martin
+user_712,25-34,Beginner,Career Change,digitalmarketing,Sarah Johnson
+user_713,25-34,Beginner,Career Change,digitalmarketing,Linda Martin
+user_714,35-44,Beginner,Career Change,digitalmarketing,Anthony Clark
+user_715,35-44,Beginner,Career Change,digitalmarketing,Charles Lee
+user_716,35-44,Intermediate,Career Change,digitalmarketing,Michael Moore
+user_717,25-34,Intermediate,Career Change,digitalmarketing,Robert Lee
+user_718,35-44,Beginner,Academic Credit,digitalmarketing,Susan Thomas
+user_719,25-34,Intermediate,Career Change,digitalmarketing,Christopher Lewis
+user_720,45-54,Beginner,Career Change,digitalmarketing,Lisa Moore
+user_721,35-44,Advanced,Upskill in Current Role,digitalmarketing,Sarah Sanchez
+user_722,35-44,Beginner,Career Change,digitalmarketing,Jennifer Martinez
+user_723,45-54,Intermediate,Upskill in Current Role,digitalmarketing,Jessica Thompson
+user_724,35-44,Expert in another field,Academic Credit,digitalmarketing,Charles Thompson
+user_725,45-54,Advanced,Hobby,digitalmarketing,Ashley Clark
+user_726,45-54,Beginner,Upskill in Current Role,digitalmarketing,Barbara Sanchez
+user_727,35-44,Beginner,Career Change,digitalmarketing,Thomas Ramirez
+user_728,25-34,Intermediate,Career Change,digitalmarketing,Sarah Hernandez
+user_729,25-34,Beginner,Upskill in Current Role,digitalmarketing,Richard Clark
+user_730,35-44,Advanced,Career Change,digitalmarketing,Michael Jackson
+user_731,45-54,Beginner,Upskill in Current Role,digitalmarketing,John Martin
+user_732,35-44,Intermediate,Career Change,digitalmarketing,Charles White
+user_733,55+,Beginner,Career Change,digitalmarketing,Barbara White
+user_734,25-34,Intermediate,Career Change,digitalmarketing,Sandra Wilson
+user_735,35-44,Beginner,Career Change,digitalmarketing,Jennifer Williams
+user_736,45-54,Expert in another field,Career Change,digitalmarketing,Elizabeth Jackson
+user_737,25-34,Intermediate,Hobby,digitalmarketing,Elizabeth Lewis
+user_738,45-54,Expert in another field,Career Change,digitalmarketing,Jessica Clark
+user_739,45-54,Expert in another field,Upskill in Current Role,digitalmarketing,Sarah Rodriguez
+user_740,35-44,Beginner,Career Change,digitalmarketing,Thomas Brown
+user_741,55+,Beginner,Career Change,digitalmarketing,Mary Rodriguez
+user_742,35-44,Intermediate,Upskill in Current Role,digitalmarketing,Lisa Jones
+user_743,35-44,Beginner,Upskill in Current Role,digitalmarketing,Joseph Thomas
+user_744,55+,Intermediate,Academic Credit,digitalmarketing,David Gonzales
+user_745,25-34,Beginner,Career Change,digitalmarketing,Barbara Moore
+user_746,25-34,Beginner,Career Change,digitalmarketing,Sarah Anderson
+user_747,25-34,Expert in another field,Career Change,digitalmarketing,Betty Davis
+user_748,45-54,Beginner,Hobby,digitalmarketing,Jessica Johnson
+user_749,45-54,Intermediate,Career Change,digitalmarketing,Richard Johnson
+user_750,35-44,Beginner,Career Change,digitalmarketing,Richard Wilson
+user_751,25-34,Beginner,Career Change,entrepreneurship,Karen Lee
+user_752,55+,Expert in another field,Career Change,entrepreneurship,Linda Johnson
+user_753,25-34,Beginner,Upskill in Current Role,entrepreneurship,Robert Robinson
+user_754,25-34,Expert in another field,Academic Credit,entrepreneurship,Sarah Hernandez
+user_755,35-44,Expert in another field,Career Change,entrepreneurship,Nancy Anderson
+user_756,35-44,Beginner,Career Change,entrepreneurship,Susan Hernandez
+user_757,45-54,Advanced,Academic Credit,entrepreneurship,Linda Martin
+user_758,25-34,Expert in another field,Career Change,entrepreneurship,Sarah Ramirez
+user_759,25-34,Beginner,Career Change,entrepreneurship,Elizabeth Harris
+user_760,35-44,Expert in another field,Upskill in Current Role,entrepreneurship,Mark Lewis
+user_761,25-34,Beginner,Career Change,entrepreneurship,Sarah White
+user_762,45-54,Beginner,Career Change,entrepreneurship,Robert Perez
+user_763,35-44,Intermediate,Career Change,entrepreneurship,Robert Gonzales
+user_764,35-44,Intermediate,Upskill in Current Role,entrepreneurship,Richard Lopez
+user_765,45-54,Expert in another field,Career Change,entrepreneurship,Richard White
+user_766,35-44,Beginner,Career Change,entrepreneurship,Patricia Jones
+user_767,35-44,Beginner,Career Change,entrepreneurship,Daniel Wilson
+user_768,45-54,Beginner,Career Change,entrepreneurship,Sandra Brown
+user_769,55+,Intermediate,Career Change,entrepreneurship,Susan Sanchez
+user_770,45-54,Beginner,Academic Credit,entrepreneurship,Lisa Lopez
+user_771,35-44,Beginner,Upskill in Current Role,entrepreneurship,Elizabeth Martin
+user_772,45-54,Intermediate,Career Change,entrepreneurship,Jessica Perez
+user_773,55+,Beginner,Career Change,entrepreneurship,Christopher Davis
+user_774,35-44,Expert in another field,Career Change,entrepreneurship,Betty Perez
+user_775,25-34,Beginner,Career Change,entrepreneurship,John Robinson
+user_776,35-44,Beginner,Career Change,entrepreneurship,Patricia Thompson
+user_777,25-34,Beginner,Upskill in Current Role,entrepreneurship,Charles Martinez
+user_778,35-44,Intermediate,Career Change,entrepreneurship,Joseph Brown
+user_779,25-34,Intermediate,Upskill in Current Role,entrepreneurship,Elizabeth Rodriguez
+user_780,35-44,Beginner,Hobby,entrepreneurship,John Smith
+user_781,35-44,Beginner,Upskill in Current Role,entrepreneurship,Betty Clark
+user_782,25-34,Intermediate,Upskill in Current Role,entrepreneurship,Charles Harris
+user_783,35-44,Intermediate,Career Change,entrepreneurship,Matthew Moore
+user_784,35-44,Beginner,Academic Credit,entrepreneurship,Lisa Miller
+user_785,25-34,Beginner,Career Change,entrepreneurship,Susan White
+user_786,25-34,Beginner,Career Change,entrepreneurship,Lisa Lee
+user_787,25-34,Intermediate,Career Change,entrepreneurship,Sarah Brown
+user_788,35-44,Beginner,Career Change,entrepreneurship,David Lee
+user_789,25-34,Beginner,Career Change,entrepreneurship,Daniel Williams
+user_790,45-54,Beginner,Career Change,entrepreneurship,Christopher Ramirez
+user_791,25-34,Beginner,Academic Credit,entrepreneurship,John Thomas
+user_792,45-54,Beginner,Career Change,entrepreneurship,Mark Thompson
+user_793,45-54,Beginner,Career Change,entrepreneurship,Joseph Miller
+user_794,35-44,Expert in another field,Upskill in Current Role,entrepreneurship,Lisa Smith
+user_795,25-34,Expert in another field,Upskill in Current Role,entrepreneurship,Karen Moore
+user_796,35-44,Beginner,Career Change,entrepreneurship,Linda Robinson
+user_797,35-44,Expert in another field,Career Change,entrepreneurship,John Jackson
+user_798,35-44,Intermediate,Hobby,entrepreneurship,Karen Perez
+user_799,55+,Beginner,Career Change,entrepreneurship,Richard Perez
+user_800,25-34,Beginner,Career Change,entrepreneurship,Mary White
+user_801,25-34,Expert in another field,Upskill in Current Role,excel,Susan Williams
+user_802,25-34,Beginner,Upskill in Current Role,excel,Charles Martinez
+user_803,25-34,Beginner,Career Change,excel,Jessica Miller
+user_804,35-44,Beginner,Career Change,excel,Daniel Jackson
+user_805,25-34,Beginner,Upskill in Current Role,excel,Elizabeth Rodriguez
+user_806,55+,Intermediate,Upskill in Current Role,excel,Ashley Lewis
+user_807,35-44,Beginner,Upskill in Current Role,excel,Elizabeth Moore
+user_808,25-34,Intermediate,Career Change,excel,William Moore
+user_809,45-54,Expert in another field,Career Change,excel,Jessica White
+user_810,45-54,Beginner,Upskill in Current Role,excel,Ashley Thomas
+user_811,25-34,Beginner,Career Change,excel,Mary Lee
+user_812,25-34,Beginner,Upskill in Current Role,excel,Michael Hernandez
+user_813,25-34,Beginner,Upskill in Current Role,excel,Richard Lee
+user_814,25-34,Beginner,Upskill in Current Role,excel,Anthony Moore
+user_815,25-34,Beginner,Career Change,excel,Matthew Sanchez
+user_816,45-54,Beginner,Career Change,excel,Jessica White
+user_817,45-54,Intermediate,Upskill in Current Role,excel,John Thompson
+user_818,25-34,Beginner,Academic Credit,excel,Ashley Thomas
+user_819,25-34,Beginner,Upskill in Current Role,excel,Linda Harris
+user_820,55+,Beginner,Upskill in Current Role,excel,Charles Anderson
+user_821,45-54,Intermediate,Career Change,excel,Joseph Rodriguez
+user_822,45-54,Beginner,Career Change,excel,Matthew Jones
+user_823,35-44,Beginner,Career Change,excel,Sandra Smith
+user_824,45-54,Beginner,Career Change,excel,James Thompson
+user_825,55+,Intermediate,Career Change,excel,Betty Moore
+user_826,25-34,Beginner,Career Change,excel,William Davis
+user_827,55+,Expert in another field,Hobby,excel,David Davis
+user_828,35-44,Beginner,Upskill in Current Role,excel,Susan Jones
+user_829,25-34,Beginner,Career Change,excel,Anthony Lopez
+user_830,25-34,Intermediate,Career Change,excel,Jennifer Lewis
+user_831,25-34,Beginner,Career Change,excel,Ashley Clark
+user_832,45-54,Intermediate,Upskill in Current Role,excel,Ashley Hernandez
+user_833,45-54,Beginner,Career Change,excel,William Taylor
+user_834,35-44,Advanced,Career Change,excel,David Garcia
+user_835,45-54,Intermediate,Academic Credit,excel,Ashley White
+user_836,25-34,Intermediate,Career Change,excel,Lisa Martin
+user_837,25-34,Intermediate,Career Change,excel,Michael Thompson
+user_838,25-34,Beginner,Academic Credit,excel,James Rodriguez
+user_839,35-44,Beginner,Upskill in Current Role,excel,Patricia Moore
+user_840,45-54,Intermediate,Upskill in Current Role,excel,Mary Taylor
+user_841,55+,Expert in another field,Career Change,excel,Karen Williams
+user_842,25-34,Intermediate,Hobby,excel,Thomas Thomas
+user_843,45-54,Expert in another field,Career Change,excel,Matthew Hernandez
+user_844,35-44,Intermediate,Career Change,excel,Lisa Garcia
+user_845,35-44,Beginner,Upskill in Current Role,excel,Anthony Jones
+user_846,25-34,Beginner,Career Change,excel,Richard Jackson
+user_847,35-44,Beginner,Career Change,excel,Susan Miller
+user_848,35-44,Beginner,Upskill in Current Role,excel,Jennifer Anderson
+user_849,35-44,Beginner,Career Change,excel,Richard Harris
+user_850,25-34,Advanced,Career Change,excel,Charles Martinez
+user_851,45-54,Expert in another field,Career Change,fintech,Betty Thomas
+user_852,55+,Intermediate,Career Change,fintech,Jessica Robinson
+user_853,35-44,Intermediate,Career Change,fintech,Daniel Lee
+user_854,35-44,Beginner,Hobby,fintech,Joseph Moore
+user_855,55+,Intermediate,Upskill in Current Role,fintech,Nancy Jackson
+user_856,25-34,Beginner,Career Change,fintech,Barbara Rodriguez
+user_857,35-44,Intermediate,Hobby,fintech,Sarah Moore
+user_858,25-34,Intermediate,Academic Credit,fintech,Jessica Sanchez
+user_859,25-34,Beginner,Career Change,fintech,Anthony Garcia
+user_860,45-54,Beginner,Career Change,fintech,Betty Martinez
+user_861,35-44,Beginner,Career Change,fintech,James Martinez
+user_862,25-34,Expert in another field,Career Change,fintech,Karen Lee
+user_863,55+,Intermediate,Upskill in Current Role,fintech,Susan Jones
+user_864,35-44,Beginner,Career Change,fintech,Michael Harris
+user_865,45-54,Beginner,Career Change,fintech,Thomas Martin
+user_866,35-44,Expert in another field,Career Change,fintech,Michael Jones
+user_867,25-34,Beginner,Upskill in Current Role,fintech,Jessica Taylor
+user_868,55+,Intermediate,Career Change,fintech,Barbara Hernandez
+user_869,35-44,Beginner,Upskill in Current Role,fintech,Lisa Clark
+user_870,25-34,Intermediate,Career Change,fintech,Jessica Robinson
+user_871,25-34,Intermediate,Career Change,fintech,Daniel Jackson
+user_872,25-34,Beginner,Career Change,fintech,Sandra Miller
+user_873,35-44,Beginner,Upskill in Current Role,fintech,Jennifer Jones
+user_874,25-34,Intermediate,Upskill in Current Role,fintech,Richard Thompson
+user_875,45-54,Intermediate,Hobby,fintech,Barbara Miller
+user_876,35-44,Intermediate,Career Change,fintech,Thomas Thomas
+user_877,25-34,Beginner,Career Change,fintech,David Sanchez
+user_878,35-44,Expert in another field,Career Change,fintech,Betty Lewis
+user_879,45-54,Intermediate,Upskill in Current Role,fintech,Christopher Jones
+user_880,25-34,Advanced,Career Change,fintech,Christopher Robinson
+user_881,45-54,Beginner,Academic Credit,fintech,James Ramirez
+user_882,25-34,Intermediate,Career Change,fintech,Anthony Smith
+user_883,45-54,Expert in another field,Career Change,fintech,Robert Perez
+user_884,35-44,Beginner,Career Change,fintech,John Johnson
+user_885,35-44,Expert in another field,Career Change,fintech,Lisa Lee
+user_886,45-54,Beginner,Career Change,fintech,Christopher Gonzales
+user_887,35-44,Intermediate,Upskill in Current Role,fintech,Mark Clark
+user_888,45-54,Intermediate,Upskill in Current Role,fintech,Betty Martin
+user_889,25-34,Beginner,Career Change,fintech,Linda Williams
+user_890,25-34,Beginner,Upskill in Current Role,fintech,Betty Johnson
+user_891,35-44,Intermediate,Career Change,fintech,Mark Thompson
+user_892,25-34,Advanced,Upskill in Current Role,fintech,Sarah Anderson
+user_893,25-34,Expert in another field,Career Change,fintech,Sandra Hernandez
+user_894,45-54,Intermediate,Upskill in Current Role,fintech,Ashley Robinson
+user_895,35-44,Beginner,Upskill in Current Role,fintech,Robert Ramirez
+user_896,25-34,Intermediate,Upskill in Current Role,fintech,Betty Williams
+user_897,25-34,Intermediate,Hobby,fintech,Joseph Rodriguez
+user_898,35-44,Beginner,Career Change,fintech,William Williams
+user_899,25-34,Intermediate,Career Change,fintech,Charles Garcia
+user_900,35-44,Advanced,Career Change,fintech,Nancy Harris
+user_901,45-54,Advanced,Upskill in Current Role,gamedev,Robert Jackson
+user_902,45-54,Intermediate,Career Change,gamedev,Ashley Thompson
+user_903,45-54,Expert in another field,Upskill in Current Role,gamedev,Thomas Williams
+user_904,25-34,Beginner,Upskill in Current Role,gamedev,Susan Johnson
+user_905,35-44,Beginner,Upskill in Current Role,gamedev,Richard Harris
+user_906,25-34,Intermediate,Career Change,gamedev,Patricia Clark
+user_907,25-34,Intermediate,Career Change,gamedev,Charles Robinson
+user_908,45-54,Beginner,Academic Credit,gamedev,Ashley Jones
+user_909,35-44,Beginner,Career Change,gamedev,Patricia Garcia
+user_910,45-54,Beginner,Career Change,gamedev,Sandra Gonzales
+user_911,25-34,Beginner,Career Change,gamedev,Joseph Clark
+user_912,35-44,Expert in another field,Career Change,gamedev,Sarah Sanchez
+user_913,35-44,Beginner,Upskill in Current Role,gamedev,Mary Clark
+user_914,45-54,Intermediate,Career Change,gamedev,Charles Perez
+user_915,45-54,Beginner,Career Change,gamedev,Barbara Anderson
+user_916,55+,Beginner,Career Change,gamedev,Barbara Perez
+user_917,25-34,Beginner,Career Change,gamedev,Sandra Miller
+user_918,25-34,Expert in another field,Career Change,gamedev,Michael Rodriguez
+user_919,25-34,Advanced,Career Change,gamedev,David Taylor
+user_920,25-34,Advanced,Career Change,gamedev,Daniel Harris
+user_921,35-44,Beginner,Career Change,gamedev,Anthony Perez
+user_922,35-44,Beginner,Upskill in Current Role,gamedev,Jessica Davis
+user_923,45-54,Beginner,Upskill in Current Role,gamedev,Karen Rodriguez
+user_924,45-54,Expert in another field,Career Change,gamedev,David Taylor
+user_925,25-34,Beginner,Career Change,gamedev,Michael Davis
+user_926,35-44,Beginner,Career Change,gamedev,Ashley Taylor
+user_927,45-54,Expert in another field,Career Change,gamedev,Charles Hernandez
+user_928,35-44,Beginner,Upskill in Current Role,gamedev,Karen Thomas
+user_929,45-54,Beginner,Career Change,gamedev,Thomas White
+user_930,25-34,Advanced,Academic Credit,gamedev,Daniel White
+user_931,45-54,Beginner,Hobby,gamedev,Anthony Gonzales
+user_932,35-44,Beginner,Career Change,gamedev,Matthew Smith
+user_933,25-34,Intermediate,Upskill in Current Role,gamedev,Anthony Hernandez
+user_934,55+,Beginner,Career Change,gamedev,Thomas Davis
+user_935,35-44,Beginner,Career Change,gamedev,Nancy Lee
+user_936,25-34,Beginner,Upskill in Current Role,gamedev,Lisa Perez
+user_937,25-34,Beginner,Hobby,gamedev,Jessica Miller
+user_938,25-34,Intermediate,Upskill in Current Role,gamedev,Anthony Jones
+user_939,25-34,Beginner,Career Change,gamedev,Thomas Clark
+user_940,45-54,Advanced,Career Change,gamedev,Richard Robinson
+user_941,35-44,Intermediate,Career Change,gamedev,Matthew Martinez
+user_942,25-34,Beginner,Career Change,gamedev,Lisa Ramirez
+user_943,25-34,Intermediate,Upskill in Current Role,gamedev,Lisa Taylor
+user_944,55+,Beginner,Career Change,gamedev,Charles Martin
+user_945,25-34,Intermediate,Career Change,gamedev,Daniel Rodriguez
+user_946,25-34,Advanced,Upskill in Current Role,gamedev,Robert White
+user_947,35-44,Beginner,Hobby,gamedev,Jessica Jackson
+user_948,45-54,Beginner,Academic Credit,gamedev,Mary Johnson
+user_949,25-34,Beginner,Upskill in Current Role,gamedev,Christopher Miller
+user_950,35-44,Beginner,Career Change,gamedev,Ashley Perez
+user_951,25-34,Intermediate,Upskill in Current Role,generativeai,John Harris
+user_952,55+,Beginner,Career Change,generativeai,Ashley Harris
+user_953,35-44,Beginner,Upskill in Current Role,generativeai,Karen Garcia
+user_954,55+,Expert in another field,Career Change,generativeai,Mark Perez
+user_955,35-44,Intermediate,Career Change,generativeai,Ashley Martinez
+user_956,35-44,Beginner,Career Change,generativeai,Barbara Martinez
+user_957,25-34,Intermediate,Career Change,generativeai,David Martin
+user_958,25-34,Advanced,Hobby,generativeai,Mary Lee
+user_959,25-34,Beginner,Career Change,generativeai,Elizabeth Hernandez
+user_960,25-34,Beginner,Career Change,generativeai,Joseph Anderson
+user_961,25-34,Beginner,Academic Credit,generativeai,Anthony Perez
+user_962,25-34,Beginner,Career Change,generativeai,John Miller
+user_963,25-34,Expert in another field,Upskill in Current Role,generativeai,Sandra Taylor
+user_964,35-44,Beginner,Career Change,generativeai,Jennifer Brown
+user_965,35-44,Intermediate,Career Change,generativeai,Charles Perez
+user_966,35-44,Expert in another field,Hobby,generativeai,Ashley Johnson
+user_967,25-34,Intermediate,Career Change,generativeai,Lisa Perez
+user_968,35-44,Beginner,Hobby,generativeai,Michael Moore
+user_969,25-34,Beginner,Academic Credit,generativeai,Mark Anderson
+user_970,45-54,Beginner,Career Change,generativeai,Mark Taylor
+user_971,45-54,Intermediate,Career Change,generativeai,Richard Lee
+user_972,55+,Beginner,Career Change,generativeai,Lisa Perez
+user_973,25-34,Beginner,Upskill in Current Role,generativeai,Linda Jones
+user_974,35-44,Beginner,Career Change,generativeai,William Brown
+user_975,45-54,Beginner,Career Change,generativeai,Joseph Williams
+user_976,35-44,Beginner,Career Change,generativeai,Anthony Robinson
+user_977,25-34,Intermediate,Career Change,generativeai,Richard Lewis
+user_978,35-44,Beginner,Upskill in Current Role,generativeai,Daniel Wilson
+user_979,25-34,Beginner,Career Change,generativeai,Sandra Anderson
+user_980,45-54,Advanced,Career Change,generativeai,John Gonzales
+user_981,45-54,Beginner,Upskill in Current Role,generativeai,Mary Ramirez
+user_982,25-34,Beginner,Career Change,generativeai,Matthew Lee
+user_983,25-34,Beginner,Hobby,generativeai,Linda Robinson
+user_984,55+,Expert in another field,Upskill in Current Role,generativeai,Matthew Robinson
+user_985,35-44,Advanced,Career Change,generativeai,Sandra Harris
+user_986,35-44,Beginner,Career Change,generativeai,Patricia White
+user_987,25-34,Intermediate,Career Change,generativeai,David Thompson
+user_988,25-34,Beginner,Upskill in Current Role,generativeai,Jessica Smith
+user_989,25-34,Beginner,Career Change,generativeai,Charles Rodriguez
+user_990,25-34,Beginner,Career Change,generativeai,Daniel Taylor
+user_991,25-34,Beginner,Career Change,generativeai,Betty Jackson
+user_992,35-44,Beginner,Career Change,generativeai,Charles Wilson
+user_993,25-34,Beginner,Academic Credit,generativeai,Linda Williams
+user_994,25-34,Expert in another field,Upskill in Current Role,generativeai,Ashley Anderson
+user_995,35-44,Beginner,Upskill in Current Role,generativeai,Daniel Brown
+user_996,45-54,Intermediate,Career Change,generativeai,Christopher Gonzales
+user_997,35-44,Beginner,Career Change,generativeai,William Martinez
+user_998,55+,Expert in another field,Upskill in Current Role,generativeai,Jennifer Clark
+user_999,35-44,Expert in another field,Hobby,generativeai,James Lopez
+user_1000,55+,Expert in another field,Career Change,generativeai,Sarah Gonzales
+user_1001,45-54,Beginner,Career Change,go_lang,Daniel Jackson
+user_1002,55+,Advanced,Academic Credit,go_lang,William Williams
+user_1003,25-34,Intermediate,Career Change,go_lang,Mark Thompson
+user_1004,35-44,Beginner,Upskill in Current Role,go_lang,Sandra Thomas
+user_1005,35-44,Beginner,Career Change,go_lang,Daniel Clark
+user_1006,35-44,Intermediate,Career Change,go_lang,Mark Anderson
+user_1007,45-54,Expert in another field,Hobby,go_lang,Sandra Hernandez
+user_1008,55+,Beginner,Career Change,go_lang,Elizabeth Jones
+user_1009,25-34,Intermediate,Career Change,go_lang,David Taylor
+user_1010,35-44,Intermediate,Career Change,go_lang,Joseph Taylor
+user_1011,25-34,Intermediate,Career Change,go_lang,Christopher Hernandez
+user_1012,35-44,Intermediate,Career Change,go_lang,James Ramirez
+user_1013,35-44,Beginner,Career Change,go_lang,William Martin
+user_1014,55+,Intermediate,Career Change,go_lang,Lisa Garcia
+user_1015,25-34,Beginner,Career Change,go_lang,Mary Williams
+user_1016,45-54,Beginner,Career Change,go_lang,Betty Gonzales
+user_1017,25-34,Beginner,Upskill in Current Role,go_lang,Ashley Lee
+user_1018,45-54,Beginner,Career Change,go_lang,Betty Wilson
+user_1019,35-44,Beginner,Career Change,go_lang,Anthony Lopez
+user_1020,25-34,Intermediate,Upskill in Current Role,go_lang,Lisa Gonzales
+user_1021,35-44,Beginner,Career Change,go_lang,Matthew Wilson
+user_1022,35-44,Advanced,Upskill in Current Role,go_lang,Elizabeth Lewis
+user_1023,25-34,Beginner,Career Change,go_lang,Sarah Martin
+user_1024,35-44,Intermediate,Hobby,go_lang,Jennifer Sanchez
+user_1025,25-34,Beginner,Upskill in Current Role,go_lang,Christopher Moore
+user_1026,25-34,Expert in another field,Career Change,go_lang,Michael Martin
+user_1027,35-44,Intermediate,Upskill in Current Role,go_lang,Sandra Williams
+user_1028,45-54,Expert in another field,Career Change,go_lang,Jessica Brown
+user_1029,25-34,Beginner,Career Change,go_lang,Betty Brown
+user_1030,25-34,Beginner,Upskill in Current Role,go_lang,Thomas Lopez
+user_1031,35-44,Intermediate,Career Change,go_lang,Joseph Rodriguez
+user_1032,55+,Beginner,Upskill in Current Role,go_lang,Betty Martinez
+user_1033,25-34,Expert in another field,Career Change,go_lang,Thomas Lewis
+user_1034,25-34,Intermediate,Hobby,go_lang,Christopher Martinez
+user_1035,25-34,Beginner,Career Change,go_lang,Daniel Taylor
+user_1036,45-54,Beginner,Academic Credit,go_lang,Karen Smith
+user_1037,25-34,Intermediate,Career Change,go_lang,James Williams
+user_1038,55+,Beginner,Career Change,go_lang,Jessica Perez
+user_1039,55+,Expert in another field,Upskill in Current Role,go_lang,Mark Clark
+user_1040,35-44,Expert in another field,Career Change,go_lang,Linda Taylor
+user_1041,45-54,Beginner,Career Change,go_lang,Thomas Anderson
+user_1042,35-44,Intermediate,Career Change,go_lang,Mark Johnson
+user_1043,35-44,Intermediate,Hobby,go_lang,Karen Clark
+user_1044,45-54,Intermediate,Career Change,go_lang,David Hernandez
+user_1045,45-54,Beginner,Career Change,go_lang,Karen Perez
+user_1046,45-54,Beginner,Career Change,go_lang,Elizabeth Clark
+user_1047,35-44,Intermediate,Career Change,go_lang,Charles Smith
+user_1048,45-54,Intermediate,Hobby,go_lang,Jennifer Miller
+user_1049,45-54,Beginner,Career Change,go_lang,Jessica Lopez
+user_1050,45-54,Beginner,Upskill in Current Role,go_lang,Christopher Lewis
+user_1051,55+,Beginner,Career Change,graphicdesign,Christopher Thomas
+user_1052,45-54,Beginner,Career Change,graphicdesign,Joseph White
+user_1053,25-34,Intermediate,Academic Credit,graphicdesign,Linda Garcia
+user_1054,55+,Beginner,Career Change,graphicdesign,James Jackson
+user_1055,25-34,Beginner,Hobby,graphicdesign,Anthony Harris
+user_1056,35-44,Intermediate,Career Change,graphicdesign,Susan Rodriguez
+user_1057,25-34,Intermediate,Career Change,graphicdesign,William Taylor
+user_1058,35-44,Intermediate,Career Change,graphicdesign,Elizabeth Clark
+user_1059,25-34,Intermediate,Upskill in Current Role,graphicdesign,Christopher Lee
+user_1060,25-34,Beginner,Hobby,graphicdesign,Jessica Jones
+user_1061,45-54,Beginner,Hobby,graphicdesign,Matthew Lee
+user_1062,35-44,Beginner,Career Change,graphicdesign,Michael Martin
+user_1063,25-34,Intermediate,Career Change,graphicdesign,Susan Jackson
+user_1064,35-44,Beginner,Upskill in Current Role,graphicdesign,Barbara Rodriguez
+user_1065,25-34,Beginner,Career Change,graphicdesign,Joseph Thompson
+user_1066,35-44,Beginner,Career Change,graphicdesign,David Anderson
+user_1067,25-34,Intermediate,Hobby,graphicdesign,Sarah Johnson
+user_1068,25-34,Advanced,Career Change,graphicdesign,Karen Hernandez
+user_1069,35-44,Intermediate,Upskill in Current Role,graphicdesign,Sandra Martinez
+user_1070,45-54,Beginner,Career Change,graphicdesign,Jennifer Robinson
+user_1071,35-44,Intermediate,Career Change,graphicdesign,Jennifer Lee
+user_1072,25-34,Intermediate,Upskill in Current Role,graphicdesign,Mark Williams
+user_1073,35-44,Intermediate,Career Change,graphicdesign,Anthony Rodriguez
+user_1074,25-34,Beginner,Career Change,graphicdesign,Jessica Williams
+user_1075,25-34,Beginner,Career Change,graphicdesign,Michael Anderson
+user_1076,35-44,Intermediate,Upskill in Current Role,graphicdesign,Daniel Garcia
+user_1077,25-34,Intermediate,Career Change,graphicdesign,William Miller
+user_1078,35-44,Beginner,Academic Credit,graphicdesign,Jennifer Williams
+user_1079,45-54,Intermediate,Career Change,graphicdesign,William Jones
+user_1080,25-34,Advanced,Career Change,graphicdesign,Anthony Moore
+user_1081,55+,Beginner,Career Change,graphicdesign,William Martin
+user_1082,25-34,Intermediate,Career Change,graphicdesign,Joseph Davis
+user_1083,25-34,Expert in another field,Career Change,graphicdesign,Daniel Lee
+user_1084,45-54,Intermediate,Hobby,graphicdesign,Richard Gonzales
+user_1085,45-54,Intermediate,Career Change,graphicdesign,Susan Garcia
+user_1086,25-34,Intermediate,Upskill in Current Role,graphicdesign,Lisa Gonzales
+user_1087,35-44,Beginner,Academic Credit,graphicdesign,Susan Ramirez
+user_1088,45-54,Beginner,Career Change,graphicdesign,Patricia Jackson
+user_1089,25-34,Expert in another field,Career Change,graphicdesign,James Smith
+user_1090,45-54,Beginner,Career Change,graphicdesign,Sarah Ramirez
+user_1091,45-54,Beginner,Career Change,graphicdesign,Thomas Robinson
+user_1092,55+,Beginner,Upskill in Current Role,graphicdesign,Sandra Anderson
+user_1093,35-44,Expert in another field,Career Change,graphicdesign,John Sanchez
+user_1094,25-34,Beginner,Career Change,graphicdesign,Jessica Lee
+user_1095,25-34,Beginner,Career Change,graphicdesign,Mary Perez
+user_1096,35-44,Expert in another field,Academic Credit,graphicdesign,Richard Sanchez
+user_1097,35-44,Expert in another field,Upskill in Current Role,graphicdesign,David Williams
+user_1098,25-34,Expert in another field,Career Change,graphicdesign,Joseph Davis
+user_1099,25-34,Advanced,Career Change,graphicdesign,John Lopez
+user_1100,25-34,Beginner,Career Change,graphicdesign,James Lee
+user_1101,25-34,Intermediate,Career Change,investment_banking,Matthew Miller
+user_1102,25-34,Expert in another field,Career Change,investment_banking,Robert Moore
+user_1103,55+,Intermediate,Career Change,investment_banking,Joseph Miller
+user_1104,25-34,Intermediate,Upskill in Current Role,investment_banking,Nancy Williams
+user_1105,35-44,Beginner,Career Change,investment_banking,Robert Ramirez
+user_1106,35-44,Expert in another field,Career Change,investment_banking,Linda Sanchez
+user_1107,45-54,Advanced,Upskill in Current Role,investment_banking,Mary Lewis
+user_1108,35-44,Beginner,Career Change,investment_banking,Charles Hernandez
+user_1109,25-34,Intermediate,Upskill in Current Role,investment_banking,John Martinez
+user_1110,35-44,Beginner,Upskill in Current Role,investment_banking,Barbara Hernandez
+user_1111,25-34,Intermediate,Hobby,investment_banking,Richard Brown
+user_1112,25-34,Beginner,Upskill in Current Role,investment_banking,David Jackson
+user_1113,45-54,Expert in another field,Career Change,investment_banking,Robert Jones
+user_1114,45-54,Beginner,Career Change,investment_banking,Anthony Harris
+user_1115,35-44,Beginner,Upskill in Current Role,investment_banking,Barbara Jones
+user_1116,35-44,Intermediate,Upskill in Current Role,investment_banking,Betty White
+user_1117,25-34,Beginner,Upskill in Current Role,investment_banking,Charles Davis
+user_1118,45-54,Intermediate,Hobby,investment_banking,Linda Jones
+user_1119,35-44,Intermediate,Hobby,investment_banking,Nancy Anderson
+user_1120,45-54,Expert in another field,Academic Credit,investment_banking,Sarah Thompson
+user_1121,35-44,Expert in another field,Career Change,investment_banking,Thomas Perez
+user_1122,35-44,Intermediate,Career Change,investment_banking,Betty Sanchez
+user_1123,45-54,Beginner,Career Change,investment_banking,Nancy Harris
+user_1124,25-34,Intermediate,Upskill in Current Role,investment_banking,Sarah Williams
+user_1125,35-44,Beginner,Career Change,investment_banking,Karen Martin
+user_1126,45-54,Beginner,Career Change,investment_banking,Lisa Smith
+user_1127,35-44,Expert in another field,Upskill in Current Role,investment_banking,Susan Martin
+user_1128,35-44,Intermediate,Career Change,investment_banking,Sandra Ramirez
+user_1129,45-54,Beginner,Career Change,investment_banking,Daniel Smith
+user_1130,55+,Intermediate,Career Change,investment_banking,Daniel Harris
+user_1131,45-54,Intermediate,Career Change,investment_banking,Elizabeth Martinez
+user_1132,35-44,Intermediate,Career Change,investment_banking,Linda Miller
+user_1133,55+,Intermediate,Career Change,investment_banking,Sarah Harris
+user_1134,45-54,Beginner,Hobby,investment_banking,William Davis
+user_1135,45-54,Beginner,Career Change,investment_banking,Richard Robinson
+user_1136,55+,Beginner,Career Change,investment_banking,Barbara Thompson
+user_1137,35-44,Beginner,Career Change,investment_banking,Charles Wilson
+user_1138,55+,Beginner,Academic Credit,investment_banking,Michael Clark
+user_1139,45-54,Intermediate,Upskill in Current Role,investment_banking,William Moore
+user_1140,25-34,Intermediate,Career Change,investment_banking,Christopher Hernandez
+user_1141,35-44,Intermediate,Upskill in Current Role,investment_banking,Patricia Moore
+user_1142,35-44,Intermediate,Career Change,investment_banking,Patricia Anderson
+user_1143,35-44,Intermediate,Career Change,investment_banking,William Perez
+user_1144,35-44,Intermediate,Career Change,investment_banking,Patricia Jones
+user_1145,25-34,Beginner,Career Change,investment_banking,Joseph Miller
+user_1146,25-34,Intermediate,Career Change,investment_banking,Thomas Lopez
+user_1147,25-34,Intermediate,Career Change,investment_banking,Anthony Davis
+user_1148,35-44,Beginner,Upskill in Current Role,investment_banking,Anthony Wilson
+user_1149,35-44,Beginner,Career Change,investment_banking,Christopher Hernandez
+user_1150,45-54,Intermediate,Hobby,investment_banking,Patricia Lee
+user_1151,25-34,Beginner,Career Change,iot,Lisa Clark
+user_1152,35-44,Intermediate,Upskill in Current Role,iot,Richard Davis
+user_1153,35-44,Intermediate,Hobby,iot,Linda Sanchez
+user_1154,45-54,Expert in another field,Upskill in Current Role,iot,Sarah Martinez
+user_1155,55+,Intermediate,Career Change,iot,Joseph Thomas
+user_1156,55+,Beginner,Career Change,iot,Robert Hernandez
+user_1157,25-34,Expert in another field,Career Change,iot,Sarah Moore
+user_1158,45-54,Expert in another field,Hobby,iot,Betty Lewis
+user_1159,25-34,Beginner,Career Change,iot,Mark Rodriguez
+user_1160,25-34,Intermediate,Career Change,iot,Ashley Clark
+user_1161,45-54,Intermediate,Career Change,iot,Joseph Thompson
+user_1162,25-34,Beginner,Upskill in Current Role,iot,Mary Hernandez
+user_1163,35-44,Beginner,Career Change,iot,Richard Rodriguez
+user_1164,25-34,Intermediate,Career Change,iot,John Clark
+user_1165,25-34,Beginner,Academic Credit,iot,James Thomas
+user_1166,35-44,Beginner,Hobby,iot,Mark Anderson
+user_1167,25-34,Expert in another field,Career Change,iot,Sarah Gonzales
+user_1168,25-34,Beginner,Hobby,iot,Richard Ramirez
+user_1169,35-44,Intermediate,Career Change,iot,Sarah Moore
+user_1170,35-44,Intermediate,Upskill in Current Role,iot,Jessica White
+user_1171,45-54,Intermediate,Career Change,iot,Jennifer Taylor
+user_1172,25-34,Intermediate,Career Change,iot,Joseph Garcia
+user_1173,55+,Beginner,Upskill in Current Role,iot,Richard Miller
+user_1174,35-44,Beginner,Career Change,iot,Patricia Perez
+user_1175,55+,Expert in another field,Upskill in Current Role,iot,Betty Garcia
+user_1176,35-44,Intermediate,Career Change,iot,Jennifer Clark
+user_1177,45-54,Beginner,Career Change,iot,Charles Clark
+user_1178,35-44,Intermediate,Career Change,iot,Sarah Martinez
+user_1179,25-34,Beginner,Career Change,iot,Daniel Jones
+user_1180,55+,Beginner,Career Change,iot,Mary Lopez
+user_1181,25-34,Expert in another field,Upskill in Current Role,iot,Sandra Thomas
+user_1182,25-34,Beginner,Career Change,iot,Jennifer Lopez
+user_1183,45-54,Beginner,Hobby,iot,Barbara Thompson
+user_1184,35-44,Intermediate,Career Change,iot,Jennifer Jones
+user_1185,45-54,Beginner,Career Change,iot,Sarah Robinson
+user_1186,35-44,Intermediate,Upskill in Current Role,iot,Elizabeth Taylor
+user_1187,35-44,Intermediate,Upskill in Current Role,iot,Joseph Lee
+user_1188,55+,Intermediate,Career Change,iot,Mary Brown
+user_1189,55+,Beginner,Career Change,iot,Betty Harris
+user_1190,35-44,Beginner,Career Change,iot,Patricia Martinez
+user_1191,25-34,Beginner,Career Change,iot,Jessica Clark
+user_1192,25-34,Advanced,Career Change,iot,Barbara Williams
+user_1193,35-44,Intermediate,Career Change,iot,Sandra Hernandez
+user_1194,25-34,Advanced,Career Change,iot,Nancy Martinez
+user_1195,35-44,Beginner,Upskill in Current Role,iot,Susan Moore
+user_1196,35-44,Expert in another field,Upskill in Current Role,iot,James Robinson
+user_1197,45-54,Intermediate,Career Change,iot,Karen Wilson
+user_1198,35-44,Intermediate,Upskill in Current Role,iot,Christopher Williams
+user_1199,25-34,Intermediate,Career Change,iot,David Taylor
+user_1200,55+,Intermediate,Upskill in Current Role,iot,John Moore
+user_1201,55+,Intermediate,Career Change,java,Matthew Moore
+user_1202,25-34,Advanced,Academic Credit,java,Matthew Lewis
+user_1203,45-54,Intermediate,Upskill in Current Role,java,David Martin
+user_1204,55+,Beginner,Upskill in Current Role,java,Linda Lopez
+user_1205,25-34,Intermediate,Career Change,java,Daniel Jackson
+user_1206,45-54,Expert in another field,Career Change,java,David Taylor
+user_1207,55+,Beginner,Academic Credit,java,Sandra Miller
+user_1208,55+,Intermediate,Career Change,java,Sandra Hernandez
+user_1209,25-34,Beginner,Hobby,java,Nancy Thompson
+user_1210,35-44,Intermediate,Upskill in Current Role,java,Sandra Sanchez
+user_1211,45-54,Beginner,Upskill in Current Role,java,James Robinson
+user_1212,55+,Beginner,Career Change,java,William Miller
+user_1213,45-54,Beginner,Hobby,java,William Sanchez
+user_1214,55+,Intermediate,Hobby,java,James Moore
+user_1215,55+,Intermediate,Career Change,java,Richard Gonzales
+user_1216,25-34,Expert in another field,Career Change,java,Susan Thompson
+user_1217,35-44,Intermediate,Upskill in Current Role,java,Barbara Thomas
+user_1218,25-34,Beginner,Upskill in Current Role,java,Barbara White
+user_1219,35-44,Beginner,Career Change,java,Joseph Martinez
+user_1220,25-34,Beginner,Academic Credit,java,Betty Moore
+user_1221,25-34,Beginner,Career Change,java,Matthew Lewis
+user_1222,35-44,Beginner,Upskill in Current Role,java,Charles Thompson
+user_1223,55+,Beginner,Career Change,java,Sarah Rodriguez
+user_1224,25-34,Beginner,Career Change,java,Daniel Lewis
+user_1225,35-44,Intermediate,Career Change,java,Lisa Hernandez
+user_1226,35-44,Beginner,Hobby,java,Linda Moore
+user_1227,35-44,Beginner,Upskill in Current Role,java,Daniel Thompson
+user_1228,55+,Intermediate,Upskill in Current Role,java,Jessica Lewis
+user_1229,35-44,Intermediate,Career Change,java,Anthony Garcia
+user_1230,25-34,Intermediate,Hobby,java,Anthony Sanchez
+user_1231,35-44,Beginner,Career Change,java,Betty Moore
+user_1232,25-34,Intermediate,Career Change,java,Anthony Robinson
+user_1233,25-34,Intermediate,Upskill in Current Role,java,Barbara Davis
+user_1234,45-54,Intermediate,Career Change,java,Linda Sanchez
+user_1235,45-54,Beginner,Upskill in Current Role,java,Robert Thompson
+user_1236,25-34,Beginner,Career Change,java,Susan Taylor
+user_1237,25-34,Beginner,Career Change,java,Christopher Anderson
+user_1238,45-54,Expert in another field,Career Change,java,Lisa White
+user_1239,35-44,Expert in another field,Hobby,java,Karen Johnson
+user_1240,45-54,Intermediate,Career Change,java,Jennifer Miller
+user_1241,25-34,Beginner,Career Change,java,Sarah Jones
+user_1242,35-44,Intermediate,Career Change,java,William Wilson
+user_1243,45-54,Beginner,Career Change,java,Michael Garcia
+user_1244,45-54,Beginner,Career Change,java,Susan Hernandez
+user_1245,25-34,Intermediate,Career Change,java,Jessica Clark
+user_1246,25-34,Intermediate,Career Change,java,William Brown
+user_1247,45-54,Expert in another field,Career Change,java,Nancy Martin
+user_1248,45-54,Beginner,Hobby,java,Betty Ramirez
+user_1249,45-54,Expert in another field,Career Change,java,Barbara Taylor
+user_1250,25-34,Intermediate,Upskill in Current Role,java,Elizabeth Jackson
+user_1251,35-44,Beginner,Career Change,kubernetes,Betty Clark
+user_1252,25-34,Intermediate,Career Change,kubernetes,William Jones
+user_1253,25-34,Intermediate,Upskill in Current Role,kubernetes,Matthew Clark
+user_1254,35-44,Advanced,Upskill in Current Role,kubernetes,Barbara Johnson
+user_1255,35-44,Intermediate,Upskill in Current Role,kubernetes,Sandra Anderson
+user_1256,25-34,Intermediate,Career Change,kubernetes,Sarah Clark
+user_1257,25-34,Beginner,Career Change,kubernetes,Jessica Jackson
+user_1258,25-34,Intermediate,Career Change,kubernetes,Charles Martinez
+user_1259,25-34,Beginner,Upskill in Current Role,kubernetes,Ashley Martinez
+user_1260,35-44,Intermediate,Career Change,kubernetes,Mary White
+user_1261,45-54,Expert in another field,Upskill in Current Role,kubernetes,Mark White
+user_1262,45-54,Beginner,Upskill in Current Role,kubernetes,Sarah Martinez
+user_1263,25-34,Beginner,Hobby,kubernetes,Karen Harris
+user_1264,35-44,Beginner,Career Change,kubernetes,Jennifer Moore
+user_1265,45-54,Beginner,Hobby,kubernetes,Sandra Perez
+user_1266,25-34,Beginner,Career Change,kubernetes,Joseph Robinson
+user_1267,35-44,Expert in another field,Upskill in Current Role,kubernetes,David Martinez
+user_1268,55+,Beginner,Academic Credit,kubernetes,Thomas Brown
+user_1269,35-44,Beginner,Upskill in Current Role,kubernetes,Richard Rodriguez
+user_1270,35-44,Beginner,Upskill in Current Role,kubernetes,Anthony Hernandez
+user_1271,35-44,Beginner,Upskill in Current Role,kubernetes,James Lopez
+user_1272,35-44,Intermediate,Career Change,kubernetes,Elizabeth Wilson
+user_1273,45-54,Intermediate,Career Change,kubernetes,Daniel Anderson
+user_1274,45-54,Intermediate,Career Change,kubernetes,Linda Davis
+user_1275,25-34,Expert in another field,Career Change,kubernetes,Jennifer White
+user_1276,45-54,Beginner,Academic Credit,kubernetes,Matthew Gonzales
+user_1277,35-44,Beginner,Hobby,kubernetes,Betty Gonzales
+user_1278,35-44,Beginner,Career Change,kubernetes,Mark Taylor
+user_1279,25-34,Intermediate,Academic Credit,kubernetes,Betty Moore
+user_1280,35-44,Beginner,Hobby,kubernetes,Mark Wilson
+user_1281,35-44,Expert in another field,Career Change,kubernetes,James Miller
+user_1282,35-44,Beginner,Career Change,kubernetes,Karen Sanchez
+user_1283,25-34,Expert in another field,Career Change,kubernetes,Sandra Thomas
+user_1284,35-44,Beginner,Career Change,kubernetes,Karen Perez
+user_1285,35-44,Beginner,Career Change,kubernetes,Susan Martinez
+user_1286,35-44,Advanced,Academic Credit,kubernetes,David Martin
+user_1287,35-44,Intermediate,Hobby,kubernetes,Patricia Smith
+user_1288,35-44,Intermediate,Career Change,kubernetes,John Williams
+user_1289,25-34,Intermediate,Career Change,kubernetes,Jessica Taylor
+user_1290,35-44,Intermediate,Career Change,kubernetes,Nancy Lee
+user_1291,45-54,Beginner,Upskill in Current Role,kubernetes,Linda Williams
+user_1292,45-54,Beginner,Career Change,kubernetes,Mark Jones
+user_1293,35-44,Beginner,Career Change,kubernetes,Daniel Harris
+user_1294,25-34,Advanced,Career Change,kubernetes,Ashley Ramirez
+user_1295,25-34,Intermediate,Upskill in Current Role,kubernetes,John Moore
+user_1296,55+,Beginner,Career Change,kubernetes,Mary Clark
+user_1297,45-54,Beginner,Upskill in Current Role,kubernetes,Mary Lopez
+user_1298,35-44,Intermediate,Career Change,kubernetes,Mary Taylor
+user_1299,35-44,Intermediate,Career Change,kubernetes,Robert Sanchez
+user_1300,45-54,Beginner,Upskill in Current Role,kubernetes,Nancy Lewis
+user_1301,25-34,Expert in another field,Career Change,leadership,Richard Anderson
+user_1302,35-44,Beginner,Career Change,leadership,David Williams
+user_1303,35-44,Advanced,Career Change,leadership,Richard Lee
+user_1304,55+,Beginner,Career Change,leadership,Sandra Lewis
+user_1305,45-54,Beginner,Career Change,leadership,Sarah Rodriguez
+user_1306,35-44,Expert in another field,Career Change,leadership,Charles Wilson
+user_1307,25-34,Beginner,Hobby,leadership,Matthew Sanchez
+user_1308,55+,Beginner,Upskill in Current Role,leadership,Ashley Davis
+user_1309,25-34,Beginner,Career Change,leadership,James Lee
+user_1310,45-54,Expert in another field,Career Change,leadership,Charles White
+user_1311,25-34,Beginner,Career Change,leadership,William Martin
+user_1312,25-34,Intermediate,Upskill in Current Role,leadership,Karen White
+user_1313,35-44,Beginner,Upskill in Current Role,leadership,Jessica Hernandez
+user_1314,25-34,Beginner,Career Change,leadership,Richard Jones
+user_1315,35-44,Beginner,Upskill in Current Role,leadership,Thomas Perez
+user_1316,35-44,Beginner,Academic Credit,leadership,Sandra Clark
+user_1317,45-54,Beginner,Career Change,leadership,Christopher Clark
+user_1318,35-44,Beginner,Career Change,leadership,Linda Wilson
+user_1319,35-44,Beginner,Career Change,leadership,James Thompson
+user_1320,35-44,Beginner,Career Change,leadership,Linda Davis
+user_1321,25-34,Beginner,Hobby,leadership,Jessica Jackson
+user_1322,55+,Beginner,Career Change,leadership,Jennifer White
+user_1323,35-44,Beginner,Career Change,leadership,William Brown
+user_1324,35-44,Beginner,Career Change,leadership,Lisa Jackson
+user_1325,45-54,Beginner,Upskill in Current Role,leadership,Mary Johnson
+user_1326,25-34,Beginner,Upskill in Current Role,leadership,Susan Wilson
+user_1327,25-34,Expert in another field,Hobby,leadership,Thomas Lee
+user_1328,45-54,Intermediate,Career Change,leadership,Sarah Williams
+user_1329,25-34,Intermediate,Career Change,leadership,Joseph White
+user_1330,35-44,Beginner,Career Change,leadership,Daniel Perez
+user_1331,35-44,Beginner,Career Change,leadership,Linda Anderson
+user_1332,25-34,Beginner,Upskill in Current Role,leadership,Lisa Smith
+user_1333,25-34,Expert in another field,Career Change,leadership,Mary Jones
+user_1334,25-34,Intermediate,Career Change,leadership,Ashley Rodriguez
+user_1335,25-34,Expert in another field,Career Change,leadership,Jennifer Williams
+user_1336,45-54,Intermediate,Academic Credit,leadership,Charles Thompson
+user_1337,25-34,Beginner,Career Change,leadership,Richard Perez
+user_1338,25-34,Beginner,Academic Credit,leadership,Anthony Miller
+user_1339,45-54,Expert in another field,Career Change,leadership,Charles Taylor
+user_1340,25-34,Intermediate,Career Change,leadership,William Hernandez
+user_1341,35-44,Beginner,Career Change,leadership,John Wilson
+user_1342,35-44,Intermediate,Upskill in Current Role,leadership,Christopher Smith
+user_1343,25-34,Intermediate,Upskill in Current Role,leadership,Michael Moore
+user_1344,45-54,Intermediate,Career Change,leadership,Elizabeth Lewis
+user_1345,45-54,Expert in another field,Career Change,leadership,Linda Anderson
+user_1346,35-44,Intermediate,Career Change,leadership,Karen Jackson
+user_1347,35-44,Beginner,Career Change,leadership,Jessica White
+user_1348,25-34,Beginner,Upskill in Current Role,leadership,Lisa Taylor
+user_1349,45-54,Beginner,Career Change,leadership,William Brown
+user_1350,45-54,Expert in another field,Career Change,leadership,Nancy Clark
+user_1351,35-44,Beginner,Career Change,linux,William Garcia
+user_1352,25-34,Expert in another field,Upskill in Current Role,linux,Susan Taylor
+user_1353,55+,Advanced,Career Change,linux,Daniel Ramirez
+user_1354,45-54,Intermediate,Career Change,linux,Sarah Lee
+user_1355,25-34,Intermediate,Upskill in Current Role,linux,Linda Anderson
+user_1356,25-34,Beginner,Upskill in Current Role,linux,Michael Wilson
+user_1357,35-44,Beginner,Career Change,linux,Richard Martin
+user_1358,35-44,Beginner,Hobby,linux,Michael Lopez
+user_1359,25-34,Advanced,Upskill in Current Role,linux,Linda Lee
+user_1360,25-34,Intermediate,Career Change,linux,Mary White
+user_1361,25-34,Expert in another field,Upskill in Current Role,linux,Mark White
+user_1362,55+,Advanced,Career Change,linux,David Martin
+user_1363,35-44,Beginner,Upskill in Current Role,linux,James Rodriguez
+user_1364,35-44,Beginner,Career Change,linux,Betty Sanchez
+user_1365,25-34,Intermediate,Hobby,linux,Charles White
+user_1366,25-34,Beginner,Career Change,linux,Nancy Garcia
+user_1367,35-44,Expert in another field,Career Change,linux,Richard Perez
+user_1368,35-44,Beginner,Career Change,linux,David Lopez
+user_1369,55+,Beginner,Career Change,linux,John Jones
+user_1370,25-34,Intermediate,Career Change,linux,William Gonzales
+user_1371,25-34,Intermediate,Upskill in Current Role,linux,Lisa Harris
+user_1372,55+,Beginner,Upskill in Current Role,linux,Sarah Johnson
+user_1373,45-54,Beginner,Career Change,linux,Nancy Thomas
+user_1374,45-54,Intermediate,Career Change,linux,John Lopez
+user_1375,45-54,Beginner,Career Change,linux,Lisa Moore
+user_1376,45-54,Intermediate,Upskill in Current Role,linux,Sarah Lewis
+user_1377,25-34,Intermediate,Career Change,linux,William White
+user_1378,45-54,Beginner,Career Change,linux,Anthony Brown
+user_1379,45-54,Expert in another field,Career Change,linux,Lisa Thomas
+user_1380,25-34,Beginner,Upskill in Current Role,linux,William Lewis
+user_1381,35-44,Beginner,Career Change,linux,Matthew Moore
+user_1382,25-34,Beginner,Career Change,linux,Betty Rodriguez
+user_1383,35-44,Intermediate,Career Change,linux,Charles Anderson
+user_1384,25-34,Beginner,Upskill in Current Role,linux,Jessica Ramirez
+user_1385,25-34,Intermediate,Academic Credit,linux,Christopher Smith
+user_1386,35-44,Beginner,Upskill in Current Role,linux,Betty Hernandez
+user_1387,45-54,Beginner,Career Change,linux,Jennifer Harris
+user_1388,45-54,Beginner,Hobby,linux,Elizabeth Thompson
+user_1389,25-34,Expert in another field,Career Change,linux,Thomas Thompson
+user_1390,25-34,Beginner,Hobby,linux,Joseph Moore
+user_1391,25-34,Expert in another field,Career Change,linux,Lisa Smith
+user_1392,25-34,Expert in another field,Upskill in Current Role,linux,Jennifer Sanchez
+user_1393,45-54,Beginner,Career Change,linux,Lisa Lee
+user_1394,45-54,Intermediate,Career Change,linux,John Ramirez
+user_1395,25-34,Beginner,Career Change,linux,Nancy Gonzales
+user_1396,55+,Beginner,Upskill in Current Role,linux,Mark Clark
+user_1397,25-34,Intermediate,Career Change,linux,Jessica Moore
+user_1398,45-54,Beginner,Upskill in Current Role,linux,Mark Lewis
+user_1399,55+,Expert in another field,Hobby,linux,Matthew Perez
+user_1400,55+,Intermediate,Upskill in Current Role,linux,Jennifer Clark
+user_1401,35-44,Expert in another field,Career Change,ml,Susan Martinez
+user_1402,55+,Expert in another field,Career Change,ml,John Ramirez
+user_1403,45-54,Expert in another field,Career Change,ml,Ashley Davis
+user_1404,55+,Advanced,Career Change,ml,David Anderson
+user_1405,25-34,Beginner,Career Change,ml,Karen Perez
+user_1406,25-34,Beginner,Career Change,ml,Karen Clark
+user_1407,55+,Intermediate,Upskill in Current Role,ml,Jessica Hernandez
+user_1408,45-54,Beginner,Career Change,ml,William Robinson
+user_1409,25-34,Intermediate,Upskill in Current Role,ml,Daniel Jones
+user_1410,25-34,Beginner,Career Change,ml,Lisa Brown
+user_1411,35-44,Beginner,Upskill in Current Role,ml,Thomas Williams
+user_1412,55+,Intermediate,Career Change,ml,Barbara Garcia
+user_1413,35-44,Beginner,Career Change,ml,Jessica Davis
+user_1414,35-44,Beginner,Career Change,ml,Anthony Smith
+user_1415,45-54,Intermediate,Upskill in Current Role,ml,Jessica White
+user_1416,35-44,Beginner,Upskill in Current Role,ml,Matthew Smith
+user_1417,35-44,Intermediate,Hobby,ml,Joseph Smith
+user_1418,25-34,Expert in another field,Upskill in Current Role,ml,William Thompson
+user_1419,55+,Expert in another field,Upskill in Current Role,ml,Michael Harris
+user_1420,45-54,Beginner,Academic Credit,ml,Charles Clark
+user_1421,25-34,Beginner,Career Change,ml,John Perez
+user_1422,45-54,Intermediate,Career Change,ml,Jessica Lopez
+user_1423,45-54,Beginner,Hobby,ml,Thomas Johnson
+user_1424,35-44,Beginner,Career Change,ml,Lisa Lewis
+user_1425,55+,Beginner,Hobby,ml,Daniel Robinson
+user_1426,45-54,Expert in another field,Career Change,ml,Michael Brown
+user_1427,55+,Beginner,Upskill in Current Role,ml,Anthony Smith
+user_1428,35-44,Intermediate,Career Change,ml,William Johnson
+user_1429,45-54,Beginner,Career Change,ml,Anthony Garcia
+user_1430,35-44,Intermediate,Career Change,ml,Matthew Thomas
+user_1431,25-34,Beginner,Upskill in Current Role,ml,Karen Martin
+user_1432,45-54,Expert in another field,Career Change,ml,Christopher Hernandez
+user_1433,55+,Beginner,Upskill in Current Role,ml,Sarah Miller
+user_1434,45-54,Intermediate,Career Change,ml,Mary Perez
+user_1435,45-54,Beginner,Career Change,ml,Nancy Anderson
+user_1436,35-44,Expert in another field,Academic Credit,ml,Nancy Taylor
+user_1437,25-34,Intermediate,Upskill in Current Role,ml,Patricia Sanchez
+user_1438,25-34,Beginner,Career Change,ml,Mark Hernandez
+user_1439,45-54,Expert in another field,Hobby,ml,Susan Lewis
+user_1440,45-54,Beginner,Hobby,ml,John Clark
+user_1441,45-54,Beginner,Upskill in Current Role,ml,Michael Jackson
+user_1442,55+,Expert in another field,Career Change,ml,Charles Anderson
+user_1443,25-34,Intermediate,Upskill in Current Role,ml,Linda White
+user_1444,25-34,Expert in another field,Career Change,ml,Charles Clark
+user_1445,25-34,Beginner,Career Change,ml,Sandra Davis
+user_1446,35-44,Advanced,Upskill in Current Role,ml,Richard Johnson
+user_1447,35-44,Expert in another field,Upskill in Current Role,ml,Anthony Lee
+user_1448,35-44,Expert in another field,Career Change,ml,Michael Gonzales
+user_1449,35-44,Intermediate,Career Change,ml,Michael Johnson
+user_1450,45-54,Beginner,Career Change,ml,Ashley Jackson
+user_1451,25-34,Beginner,Upskill in Current Role,mobiledev,Patricia Miller
+user_1452,35-44,Beginner,Career Change,mobiledev,Patricia Jones
+user_1453,35-44,Intermediate,Career Change,mobiledev,Sarah Williams
+user_1454,25-34,Beginner,Career Change,mobiledev,Mark Lee
+user_1455,45-54,Beginner,Career Change,mobiledev,Jessica Sanchez
+user_1456,25-34,Beginner,Upskill in Current Role,mobiledev,Karen Ramirez
+user_1457,35-44,Intermediate,Upskill in Current Role,mobiledev,Daniel White
+user_1458,25-34,Beginner,Hobby,mobiledev,Mark Lewis
+user_1459,55+,Expert in another field,Career Change,mobiledev,Matthew Miller
+user_1460,45-54,Beginner,Career Change,mobiledev,Mark Smith
+user_1461,45-54,Beginner,Career Change,mobiledev,Betty Johnson
+user_1462,25-34,Beginner,Hobby,mobiledev,Susan Perez
+user_1463,25-34,Intermediate,Upskill in Current Role,mobiledev,Barbara White
+user_1464,35-44,Expert in another field,Career Change,mobiledev,Susan Lopez
+user_1465,45-54,Beginner,Upskill in Current Role,mobiledev,Linda Sanchez
+user_1466,35-44,Beginner,Career Change,mobiledev,Jessica Martinez
+user_1467,25-34,Beginner,Upskill in Current Role,mobiledev,Ashley Jones
+user_1468,25-34,Beginner,Upskill in Current Role,mobiledev,Elizabeth Williams
+user_1469,25-34,Beginner,Career Change,mobiledev,Sandra Gonzales
+user_1470,45-54,Beginner,Career Change,mobiledev,James Hernandez
+user_1471,35-44,Beginner,Academic Credit,mobiledev,Jennifer Robinson
+user_1472,35-44,Intermediate,Hobby,mobiledev,Robert Wilson
+user_1473,35-44,Beginner,Career Change,mobiledev,Matthew Lopez
+user_1474,45-54,Beginner,Upskill in Current Role,mobiledev,Linda Clark
+user_1475,45-54,Beginner,Upskill in Current Role,mobiledev,Elizabeth Lopez
+user_1476,55+,Intermediate,Career Change,mobiledev,William Johnson
+user_1477,35-44,Beginner,Career Change,mobiledev,David Clark
+user_1478,45-54,Intermediate,Career Change,mobiledev,Linda Davis
+user_1479,55+,Expert in another field,Upskill in Current Role,mobiledev,Linda Wilson
+user_1480,25-34,Beginner,Career Change,mobiledev,Joseph Wilson
+user_1481,35-44,Intermediate,Academic Credit,mobiledev,Christopher Moore
+user_1482,55+,Intermediate,Career Change,mobiledev,Richard Hernandez
+user_1483,25-34,Beginner,Career Change,mobiledev,Sandra Jones
+user_1484,35-44,Advanced,Career Change,mobiledev,Mary Anderson
+user_1485,25-34,Intermediate,Upskill in Current Role,mobiledev,John Lewis
+user_1486,25-34,Intermediate,Career Change,mobiledev,Matthew Martinez
+user_1487,25-34,Intermediate,Upskill in Current Role,mobiledev,Mark Ramirez
+user_1488,35-44,Intermediate,Career Change,mobiledev,Nancy Garcia
+user_1489,35-44,Beginner,Hobby,mobiledev,Betty Lewis
+user_1490,55+,Intermediate,Upskill in Current Role,mobiledev,Matthew White
+user_1491,25-34,Beginner,Upskill in Current Role,mobiledev,Christopher Jackson
+user_1492,45-54,Expert in another field,Career Change,mobiledev,Ashley Harris
+user_1493,25-34,Intermediate,Upskill in Current Role,mobiledev,Lisa Sanchez
+user_1494,55+,Beginner,Upskill in Current Role,mobiledev,Barbara Hernandez
+user_1495,35-44,Intermediate,Upskill in Current Role,mobiledev,Karen Smith
+user_1496,45-54,Beginner,Career Change,mobiledev,John Robinson
+user_1497,25-34,Intermediate,Career Change,mobiledev,Karen Davis
+user_1498,45-54,Expert in another field,Upskill in Current Role,mobiledev,Linda Lewis
+user_1499,35-44,Beginner,Career Change,mobiledev,Sarah Gonzales
+user_1500,25-34,Expert in another field,Career Change,mobiledev,Karen Sanchez
+user_1501,25-34,Beginner,Upskill in Current Role,networking,Sandra Ramirez
+user_1502,25-34,Expert in another field,Career Change,networking,Mary Davis
+user_1503,55+,Beginner,Career Change,networking,Sandra Lee
+user_1504,35-44,Expert in another field,Career Change,networking,Joseph Lee
+user_1505,25-34,Beginner,Career Change,networking,Daniel White
+user_1506,25-34,Beginner,Upskill in Current Role,networking,James Wilson
+user_1507,25-34,Intermediate,Upskill in Current Role,networking,Sandra Anderson
+user_1508,45-54,Intermediate,Upskill in Current Role,networking,Patricia Smith
+user_1509,35-44,Beginner,Upskill in Current Role,networking,Michael Jones
+user_1510,35-44,Intermediate,Career Change,networking,Lisa Taylor
+user_1511,25-34,Beginner,Career Change,networking,Barbara Lewis
+user_1512,35-44,Beginner,Career Change,networking,Richard Anderson
+user_1513,35-44,Beginner,Career Change,networking,Mary Taylor
+user_1514,45-54,Beginner,Hobby,networking,Linda Wilson
+user_1515,25-34,Beginner,Upskill in Current Role,networking,Patricia Jones
+user_1516,55+,Beginner,Hobby,networking,James Perez
+user_1517,25-34,Beginner,Upskill in Current Role,networking,Susan Thomas
+user_1518,25-34,Beginner,Career Change,networking,Joseph Clark
+user_1519,45-54,Intermediate,Career Change,networking,Joseph Moore
+user_1520,35-44,Beginner,Upskill in Current Role,networking,Karen Lee
+user_1521,35-44,Intermediate,Career Change,networking,Lisa Anderson
+user_1522,35-44,Beginner,Upskill in Current Role,networking,William Davis
+user_1523,25-34,Intermediate,Career Change,networking,James White
+user_1524,35-44,Intermediate,Career Change,networking,Thomas Thompson
+user_1525,35-44,Intermediate,Upskill in Current Role,networking,Joseph Moore
+user_1526,45-54,Beginner,Career Change,networking,Elizabeth Moore
+user_1527,45-54,Expert in another field,Upskill in Current Role,networking,Anthony Davis
+user_1528,25-34,Beginner,Career Change,networking,John Thompson
+user_1529,25-34,Expert in another field,Career Change,networking,John Smith
+user_1530,25-34,Beginner,Career Change,networking,William Davis
+user_1531,25-34,Beginner,Hobby,networking,Patricia Clark
+user_1532,45-54,Intermediate,Upskill in Current Role,networking,Michael Gonzales
+user_1533,55+,Intermediate,Upskill in Current Role,networking,Susan Martin
+user_1534,35-44,Expert in another field,Upskill in Current Role,networking,Karen Smith
+user_1535,55+,Beginner,Career Change,networking,Nancy Smith
+user_1536,35-44,Intermediate,Upskill in Current Role,networking,Ashley Jones
+user_1537,25-34,Beginner,Career Change,networking,Susan Jackson
+user_1538,35-44,Beginner,Career Change,networking,Mary Hernandez
+user_1539,35-44,Beginner,Upskill in Current Role,networking,Robert Lewis
+user_1540,35-44,Beginner,Upskill in Current Role,networking,Michael Robinson
+user_1541,45-54,Expert in another field,Academic Credit,networking,Elizabeth Moore
+user_1542,55+,Expert in another field,Career Change,networking,Anthony Perez
+user_1543,25-34,Beginner,Career Change,networking,Robert Johnson
+user_1544,35-44,Beginner,Career Change,networking,Karen Smith
+user_1545,35-44,Beginner,Upskill in Current Role,networking,Barbara Moore
+user_1546,45-54,Beginner,Hobby,networking,Mary Lopez
+user_1547,35-44,Advanced,Career Change,networking,Anthony Thomas
+user_1548,25-34,Expert in another field,Career Change,networking,James Wilson
+user_1549,35-44,Beginner,Career Change,networking,Barbara Moore
+user_1550,55+,Beginner,Career Change,networking,Sarah Lopez
+user_1551,25-34,Beginner,Career Change,nlp,Anthony Martinez
+user_1552,45-54,Intermediate,Career Change,nlp,Karen Wilson
+user_1553,45-54,Expert in another field,Career Change,nlp,John Thomas
+user_1554,35-44,Expert in another field,Upskill in Current Role,nlp,Matthew Thompson
+user_1555,25-34,Intermediate,Career Change,nlp,Patricia Ramirez
+user_1556,35-44,Beginner,Career Change,nlp,Lisa Anderson
+user_1557,25-34,Advanced,Career Change,nlp,Sandra Gonzales
+user_1558,45-54,Beginner,Career Change,nlp,David Robinson
+user_1559,35-44,Beginner,Upskill in Current Role,nlp,Ashley Williams
+user_1560,45-54,Intermediate,Upskill in Current Role,nlp,Mary Perez
+user_1561,45-54,Beginner,Upskill in Current Role,nlp,Robert Thompson
+user_1562,25-34,Beginner,Career Change,nlp,Charles Miller
+user_1563,35-44,Beginner,Upskill in Current Role,nlp,Elizabeth Martin
+user_1564,35-44,Expert in another field,Career Change,nlp,Elizabeth Gonzales
+user_1565,45-54,Beginner,Academic Credit,nlp,Barbara Harris
+user_1566,35-44,Beginner,Career Change,nlp,Anthony Martinez
+user_1567,45-54,Intermediate,Career Change,nlp,Ashley Lee
+user_1568,25-34,Intermediate,Upskill in Current Role,nlp,Betty Anderson
+user_1569,25-34,Intermediate,Career Change,nlp,Susan Jones
+user_1570,25-34,Expert in another field,Career Change,nlp,John Clark
+user_1571,35-44,Intermediate,Career Change,nlp,Richard Davis
+user_1572,25-34,Intermediate,Upskill in Current Role,nlp,Robert Gonzales
+user_1573,25-34,Expert in another field,Career Change,nlp,Michael Robinson
+user_1574,25-34,Expert in another field,Career Change,nlp,Jessica White
+user_1575,25-34,Beginner,Career Change,nlp,Barbara Lewis
+user_1576,45-54,Beginner,Career Change,nlp,Anthony Jones
+user_1577,25-34,Beginner,Upskill in Current Role,nlp,Patricia Harris
+user_1578,25-34,Beginner,Upskill in Current Role,nlp,Betty Harris
+user_1579,25-34,Beginner,Upskill in Current Role,nlp,Sandra Taylor
+user_1580,35-44,Beginner,Career Change,nlp,Joseph Lee
+user_1581,45-54,Beginner,Upskill in Current Role,nlp,Jessica Harris
+user_1582,35-44,Expert in another field,Career Change,nlp,Daniel Martinez
+user_1583,35-44,Beginner,Career Change,nlp,Sarah Rodriguez
+user_1584,25-34,Intermediate,Upskill in Current Role,nlp,Michael Gonzales
+user_1585,55+,Expert in another field,Academic Credit,nlp,Barbara Taylor
+user_1586,25-34,Beginner,Career Change,nlp,Sandra White
+user_1587,25-34,Expert in another field,Career Change,nlp,Michael Thomas
+user_1588,25-34,Intermediate,Upskill in Current Role,nlp,Mark Wilson
+user_1589,55+,Expert in another field,Career Change,nlp,John Jackson
+user_1590,25-34,Intermediate,Upskill in Current Role,nlp,Barbara Garcia
+user_1591,25-34,Beginner,Career Change,nlp,Richard Lewis
+user_1592,35-44,Beginner,Career Change,nlp,Mark Thomas
+user_1593,55+,Beginner,Upskill in Current Role,nlp,Jennifer Jones
+user_1594,25-34,Intermediate,Career Change,nlp,Jessica Brown
+user_1595,35-44,Advanced,Career Change,nlp,Robert White
+user_1596,55+,Expert in another field,Upskill in Current Role,nlp,Patricia Ramirez
+user_1597,45-54,Expert in another field,Career Change,nlp,Michael Moore
+user_1598,35-44,Beginner,Career Change,nlp,Robert Hernandez
+user_1599,35-44,Expert in another field,Upskill in Current Role,nlp,Susan Wilson
+user_1600,25-34,Beginner,Upskill in Current Role,nlp,Sandra Davis
+user_1601,45-54,Beginner,Upskill in Current Role,photography,Elizabeth Rodriguez
+user_1602,35-44,Beginner,Upskill in Current Role,photography,David Martin
+user_1603,25-34,Intermediate,Career Change,photography,Charles Robinson
+user_1604,25-34,Beginner,Career Change,photography,Sarah Harris
+user_1605,35-44,Expert in another field,Upskill in Current Role,photography,John Thompson
+user_1606,35-44,Intermediate,Hobby,photography,Mark Thompson
+user_1607,45-54,Expert in another field,Hobby,photography,Mary Lee
+user_1608,25-34,Beginner,Upskill in Current Role,photography,Charles Miller
+user_1609,45-54,Intermediate,Career Change,photography,Christopher Harris
+user_1610,45-54,Beginner,Career Change,photography,David Brown
+user_1611,35-44,Expert in another field,Upskill in Current Role,photography,Michael Miller
+user_1612,55+,Intermediate,Career Change,photography,Anthony Williams
+user_1613,35-44,Expert in another field,Career Change,photography,John Ramirez
+user_1614,45-54,Beginner,Career Change,photography,David Robinson
+user_1615,45-54,Intermediate,Upskill in Current Role,photography,Christopher Jones
+user_1616,25-34,Beginner,Career Change,photography,Betty Robinson
+user_1617,25-34,Intermediate,Upskill in Current Role,photography,Christopher Garcia
+user_1618,25-34,Beginner,Upskill in Current Role,photography,Betty Brown
+user_1619,25-34,Intermediate,Career Change,photography,William Jackson
+user_1620,35-44,Beginner,Upskill in Current Role,photography,Anthony Martinez
+user_1621,35-44,Expert in another field,Upskill in Current Role,photography,Elizabeth Lopez
+user_1622,35-44,Expert in another field,Career Change,photography,Anthony Smith
+user_1623,55+,Intermediate,Upskill in Current Role,photography,Linda Williams
+user_1624,25-34,Beginner,Upskill in Current Role,photography,John Lopez
+user_1625,55+,Beginner,Career Change,photography,Anthony Martin
+user_1626,55+,Expert in another field,Upskill in Current Role,photography,Joseph Williams
+user_1627,25-34,Beginner,Career Change,photography,Ashley Brown
+user_1628,45-54,Beginner,Academic Credit,photography,Thomas Garcia
+user_1629,35-44,Intermediate,Career Change,photography,Linda Sanchez
+user_1630,55+,Beginner,Upskill in Current Role,photography,Jessica Clark
+user_1631,45-54,Intermediate,Hobby,photography,Linda Lewis
+user_1632,25-34,Intermediate,Career Change,photography,Karen Robinson
+user_1633,35-44,Beginner,Academic Credit,photography,Anthony Martinez
+user_1634,25-34,Beginner,Career Change,photography,Elizabeth Sanchez
+user_1635,25-34,Beginner,Upskill in Current Role,photography,Daniel Rodriguez
+user_1636,45-54,Intermediate,Career Change,photography,Patricia Gonzales
+user_1637,25-34,Beginner,Career Change,photography,Christopher Hernandez
+user_1638,45-54,Expert in another field,Hobby,photography,Susan Martinez
+user_1639,25-34,Beginner,Upskill in Current Role,photography,Patricia Johnson
+user_1640,25-34,Expert in another field,Career Change,photography,William Martin
+user_1641,25-34,Intermediate,Hobby,photography,Sarah Thompson
+user_1642,45-54,Intermediate,Career Change,photography,Sarah Jones
+user_1643,35-44,Intermediate,Career Change,photography,Richard Anderson
+user_1644,35-44,Beginner,Career Change,photography,Barbara Clark
+user_1645,25-34,Intermediate,Career Change,photography,Joseph Sanchez
+user_1646,45-54,Intermediate,Upskill in Current Role,photography,William Harris
+user_1647,45-54,Beginner,Career Change,photography,Susan Lopez
+user_1648,45-54,Beginner,Career Change,photography,Thomas White
+user_1649,25-34,Beginner,Hobby,photography,Sandra Garcia
+user_1650,35-44,Beginner,Career Change,photography,Mary Moore
+user_1651,55+,Advanced,Career Change,pmp,William Gonzales
+user_1652,25-34,Beginner,Hobby,pmp,John Thomas
+user_1653,55+,Intermediate,Career Change,pmp,David Garcia
+user_1654,25-34,Beginner,Hobby,pmp,Linda Rodriguez
+user_1655,35-44,Beginner,Academic Credit,pmp,Barbara Robinson
+user_1656,25-34,Intermediate,Academic Credit,pmp,Elizabeth Miller
+user_1657,45-54,Intermediate,Career Change,pmp,Jennifer Clark
+user_1658,35-44,Beginner,Hobby,pmp,John Miller
+user_1659,25-34,Beginner,Hobby,pmp,Richard Anderson
+user_1660,45-54,Beginner,Upskill in Current Role,pmp,Patricia Williams
+user_1661,35-44,Beginner,Career Change,pmp,Linda Wilson
+user_1662,55+,Expert in another field,Career Change,pmp,Sarah Garcia
+user_1663,45-54,Advanced,Academic Credit,pmp,Barbara Lewis
+user_1664,25-34,Beginner,Upskill in Current Role,pmp,Christopher Harris
+user_1665,35-44,Beginner,Academic Credit,pmp,John Davis
+user_1666,35-44,Beginner,Academic Credit,pmp,Linda Lewis
+user_1667,45-54,Beginner,Upskill in Current Role,pmp,Barbara Williams
+user_1668,45-54,Intermediate,Career Change,pmp,Sandra Rodriguez
+user_1669,25-34,Beginner,Career Change,pmp,Susan Harris
+user_1670,25-34,Intermediate,Upskill in Current Role,pmp,Betty Martinez
+user_1671,45-54,Beginner,Career Change,pmp,Anthony Miller
+user_1672,55+,Beginner,Upskill in Current Role,pmp,Joseph Wilson
+user_1673,35-44,Intermediate,Upskill in Current Role,pmp,Daniel Hernandez
+user_1674,35-44,Beginner,Career Change,pmp,Nancy Davis
+user_1675,25-34,Beginner,Career Change,pmp,James Anderson
+user_1676,35-44,Beginner,Upskill in Current Role,pmp,Mark Moore
+user_1677,25-34,Intermediate,Upskill in Current Role,pmp,Lisa Jackson
+user_1678,55+,Beginner,Academic Credit,pmp,Christopher Wilson
+user_1679,25-34,Beginner,Career Change,pmp,Patricia Lopez
+user_1680,45-54,Beginner,Upskill in Current Role,pmp,Karen Jackson
+user_1681,55+,Beginner,Upskill in Current Role,pmp,Thomas Martin
+user_1682,25-34,Intermediate,Career Change,pmp,Betty Harris
+user_1683,35-44,Beginner,Career Change,pmp,David Garcia
+user_1684,25-34,Beginner,Career Change,pmp,Christopher Smith
+user_1685,45-54,Beginner,Career Change,pmp,Joseph Smith
+user_1686,25-34,Beginner,Career Change,pmp,Anthony Williams
+user_1687,25-34,Beginner,Upskill in Current Role,pmp,Lisa Sanchez
+user_1688,35-44,Intermediate,Career Change,pmp,John White
+user_1689,45-54,Intermediate,Career Change,pmp,Thomas Lee
+user_1690,45-54,Intermediate,Career Change,pmp,Robert Lee
+user_1691,25-34,Beginner,Academic Credit,pmp,Mary Williams
+user_1692,25-34,Beginner,Upskill in Current Role,pmp,Thomas Brown
+user_1693,35-44,Expert in another field,Career Change,pmp,Lisa Moore
+user_1694,55+,Beginner,Career Change,pmp,Michael Johnson
+user_1695,55+,Beginner,Career Change,pmp,Susan Jones
+user_1696,45-54,Advanced,Upskill in Current Role,pmp,Ashley Clark
+user_1697,45-54,Intermediate,Academic Credit,pmp,Elizabeth Thomas
+user_1698,45-54,Intermediate,Upskill in Current Role,pmp,Barbara Garcia
+user_1699,45-54,Beginner,Career Change,pmp,Mark Thompson
+user_1700,35-44,Intermediate,Career Change,pmp,Elizabeth Wilson
+user_1701,55+,Beginner,Career Change,productmanagement,David Jackson
+user_1702,35-44,Intermediate,Career Change,productmanagement,Barbara Martin
+user_1703,35-44,Beginner,Career Change,productmanagement,William Thomas
+user_1704,25-34,Intermediate,Career Change,productmanagement,William Lee
+user_1705,25-34,Expert in another field,Hobby,productmanagement,Betty Wilson
+user_1706,35-44,Intermediate,Career Change,productmanagement,Thomas Martin
+user_1707,35-44,Beginner,Career Change,productmanagement,Nancy Jones
+user_1708,35-44,Expert in another field,Upskill in Current Role,productmanagement,Lisa Hernandez
+user_1709,35-44,Expert in another field,Hobby,productmanagement,Thomas White
+user_1710,25-34,Beginner,Hobby,productmanagement,Christopher Rodriguez
+user_1711,45-54,Beginner,Hobby,productmanagement,Lisa Martin
+user_1712,35-44,Intermediate,Academic Credit,productmanagement,Betty Martin
+user_1713,25-34,Beginner,Hobby,productmanagement,Matthew Harris
+user_1714,45-54,Intermediate,Career Change,productmanagement,Karen Moore
+user_1715,35-44,Intermediate,Upskill in Current Role,productmanagement,Susan Johnson
+user_1716,35-44,Beginner,Hobby,productmanagement,Michael Jackson
+user_1717,45-54,Intermediate,Career Change,productmanagement,Lisa Robinson
+user_1718,45-54,Beginner,Career Change,productmanagement,Christopher Miller
+user_1719,25-34,Expert in another field,Career Change,productmanagement,Mary Jones
+user_1720,45-54,Beginner,Career Change,productmanagement,Christopher White
+user_1721,25-34,Intermediate,Career Change,productmanagement,Richard Lewis
+user_1722,35-44,Beginner,Career Change,productmanagement,David Perez
+user_1723,25-34,Beginner,Career Change,productmanagement,Mark Sanchez
+user_1724,25-34,Beginner,Career Change,productmanagement,Mark Hernandez
+user_1725,25-34,Beginner,Career Change,productmanagement,Jessica Miller
+user_1726,35-44,Intermediate,Career Change,productmanagement,Betty Harris
+user_1727,35-44,Expert in another field,Career Change,productmanagement,William Martinez
+user_1728,25-34,Beginner,Upskill in Current Role,productmanagement,Betty Wilson
+user_1729,45-54,Beginner,Career Change,productmanagement,Christopher Robinson
+user_1730,35-44,Intermediate,Career Change,productmanagement,Sarah Martin
+user_1731,55+,Beginner,Upskill in Current Role,productmanagement,James Jones
+user_1732,25-34,Beginner,Upskill in Current Role,productmanagement,John Lopez
+user_1733,25-34,Beginner,Career Change,productmanagement,Mary Johnson
+user_1734,25-34,Expert in another field,Career Change,productmanagement,Patricia Brown
+user_1735,45-54,Beginner,Career Change,productmanagement,Christopher Brown
+user_1736,45-54,Beginner,Academic Credit,productmanagement,Richard Taylor
+user_1737,25-34,Beginner,Career Change,productmanagement,Michael Garcia
+user_1738,35-44,Beginner,Career Change,productmanagement,Anthony Davis
+user_1739,25-34,Beginner,Academic Credit,productmanagement,William Thomas
+user_1740,25-34,Intermediate,Upskill in Current Role,productmanagement,Linda Smith
+user_1741,25-34,Intermediate,Career Change,productmanagement,Jennifer Williams
+user_1742,35-44,Intermediate,Career Change,productmanagement,Thomas Smith
+user_1743,25-34,Expert in another field,Upskill in Current Role,productmanagement,Thomas Lopez
+user_1744,25-34,Beginner,Career Change,productmanagement,Michael Ramirez
+user_1745,25-34,Intermediate,Upskill in Current Role,productmanagement,Thomas Thomas
+user_1746,35-44,Intermediate,Upskill in Current Role,productmanagement,Susan Williams
+user_1747,25-34,Beginner,Upskill in Current Role,productmanagement,William Rodriguez
+user_1748,25-34,Beginner,Academic Credit,productmanagement,James Williams
+user_1749,55+,Beginner,Career Change,productmanagement,Jennifer Miller
+user_1750,35-44,Intermediate,Hobby,productmanagement,James Taylor
+user_1751,35-44,Beginner,Career Change,projectmanagement,Charles Taylor
+user_1752,45-54,Intermediate,Career Change,projectmanagement,Thomas Smith
+user_1753,45-54,Beginner,Upskill in Current Role,projectmanagement,Barbara Anderson
+user_1754,25-34,Expert in another field,Career Change,projectmanagement,William Martinez
+user_1755,25-34,Intermediate,Career Change,projectmanagement,Daniel Miller
+user_1756,45-54,Intermediate,Upskill in Current Role,projectmanagement,Charles Moore
+user_1757,25-34,Intermediate,Career Change,projectmanagement,Ashley Brown
+user_1758,25-34,Intermediate,Hobby,projectmanagement,James Smith
+user_1759,45-54,Beginner,Upskill in Current Role,projectmanagement,Elizabeth Jackson
+user_1760,25-34,Beginner,Career Change,projectmanagement,Jessica Johnson
+user_1761,25-34,Advanced,Career Change,projectmanagement,Patricia Jackson
+user_1762,25-34,Intermediate,Academic Credit,projectmanagement,Richard Lewis
+user_1763,35-44,Beginner,Career Change,projectmanagement,Jennifer Sanchez
+user_1764,35-44,Beginner,Career Change,projectmanagement,Jennifer Martinez
+user_1765,35-44,Intermediate,Career Change,projectmanagement,Richard Hernandez
+user_1766,45-54,Beginner,Career Change,projectmanagement,William Williams
+user_1767,45-54,Beginner,Career Change,projectmanagement,Michael Garcia
+user_1768,25-34,Expert in another field,Career Change,projectmanagement,James Hernandez
+user_1769,55+,Beginner,Upskill in Current Role,projectmanagement,Thomas Perez
+user_1770,55+,Beginner,Career Change,projectmanagement,Charles Lee
+user_1771,45-54,Expert in another field,Upskill in Current Role,projectmanagement,William Davis
+user_1772,25-34,Intermediate,Career Change,projectmanagement,Sarah Brown
+user_1773,35-44,Beginner,Upskill in Current Role,projectmanagement,John Wilson
+user_1774,25-34,Intermediate,Upskill in Current Role,projectmanagement,Nancy Smith
+user_1775,35-44,Intermediate,Career Change,projectmanagement,Joseph Johnson
+user_1776,25-34,Beginner,Career Change,projectmanagement,Robert White
+user_1777,25-34,Beginner,Career Change,projectmanagement,James Johnson
+user_1778,25-34,Beginner,Career Change,projectmanagement,Sarah Williams
+user_1779,35-44,Beginner,Hobby,projectmanagement,John Jones
+user_1780,25-34,Intermediate,Career Change,projectmanagement,Richard Sanchez
+user_1781,35-44,Expert in another field,Upskill in Current Role,projectmanagement,Patricia Sanchez
+user_1782,25-34,Beginner,Career Change,projectmanagement,Susan Thomas
+user_1783,45-54,Beginner,Career Change,projectmanagement,William Thompson
+user_1784,25-34,Expert in another field,Career Change,projectmanagement,John Smith
+user_1785,35-44,Advanced,Career Change,projectmanagement,Karen Brown
+user_1786,35-44,Expert in another field,Career Change,projectmanagement,Karen Perez
+user_1787,45-54,Beginner,Upskill in Current Role,projectmanagement,Nancy Ramirez
+user_1788,25-34,Beginner,Career Change,projectmanagement,Matthew Gonzales
+user_1789,25-34,Expert in another field,Career Change,projectmanagement,Thomas Jackson
+user_1790,35-44,Intermediate,Career Change,projectmanagement,Betty Davis
+user_1791,45-54,Intermediate,Career Change,projectmanagement,Linda Davis
+user_1792,45-54,Intermediate,Career Change,projectmanagement,Jennifer Lee
+user_1793,55+,Advanced,Career Change,projectmanagement,Patricia Lopez
+user_1794,35-44,Beginner,Upskill in Current Role,projectmanagement,Anthony Martinez
+user_1795,35-44,Beginner,Career Change,projectmanagement,Betty Perez
+user_1796,25-34,Beginner,Career Change,projectmanagement,Anthony Davis
+user_1797,45-54,Expert in another field,Career Change,projectmanagement,William Lopez
+user_1798,25-34,Beginner,Hobby,projectmanagement,William Moore
+user_1799,25-34,Beginner,Career Change,projectmanagement,Susan Clark
+user_1800,35-44,Beginner,Career Change,projectmanagement,Patricia Ramirez
+user_1801,35-44,Intermediate,Upskill in Current Role,python,Anthony Gonzales
+user_1802,35-44,Expert in another field,Hobby,python,Joseph Taylor
+user_1803,25-34,Beginner,Upskill in Current Role,python,Charles Clark
+user_1804,25-34,Beginner,Career Change,python,Linda Anderson
+user_1805,45-54,Beginner,Hobby,python,Anthony Jones
+user_1806,25-34,Beginner,Career Change,python,Michael Martin
+user_1807,55+,Beginner,Career Change,python,James Davis
+user_1808,35-44,Advanced,Academic Credit,python,Mark Davis
+user_1809,45-54,Intermediate,Career Change,python,Karen Jackson
+user_1810,55+,Beginner,Career Change,python,Karen Robinson
+user_1811,35-44,Expert in another field,Career Change,python,Sandra Lewis
+user_1812,45-54,Beginner,Upskill in Current Role,python,Mark Martin
+user_1813,25-34,Beginner,Career Change,python,Sandra Anderson
+user_1814,35-44,Beginner,Hobby,python,Sandra Ramirez
+user_1815,25-34,Intermediate,Career Change,python,Ashley Wilson
+user_1816,25-34,Expert in another field,Upskill in Current Role,python,Charles Robinson
+user_1817,35-44,Beginner,Upskill in Current Role,python,Jessica Anderson
+user_1818,35-44,Beginner,Career Change,python,Michael Jackson
+user_1819,55+,Beginner,Career Change,python,Matthew Lewis
+user_1820,25-34,Intermediate,Upskill in Current Role,python,Elizabeth Harris
+user_1821,25-34,Intermediate,Academic Credit,python,Patricia Ramirez
+user_1822,45-54,Beginner,Career Change,python,Christopher Hernandez
+user_1823,25-34,Intermediate,Upskill in Current Role,python,Thomas Lopez
+user_1824,45-54,Beginner,Upskill in Current Role,python,Barbara Martinez
+user_1825,35-44,Beginner,Career Change,python,Patricia Garcia
+user_1826,25-34,Intermediate,Career Change,python,Joseph Lewis
+user_1827,35-44,Beginner,Career Change,python,Daniel Moore
+user_1828,35-44,Expert in another field,Upskill in Current Role,python,Patricia Johnson
+user_1829,35-44,Beginner,Upskill in Current Role,python,James Thompson
+user_1830,25-34,Beginner,Career Change,python,Thomas Smith
+user_1831,25-34,Intermediate,Academic Credit,python,Karen Jones
+user_1832,25-34,Beginner,Career Change,python,Susan Johnson
+user_1833,35-44,Beginner,Upskill in Current Role,python,Joseph Martin
+user_1834,35-44,Beginner,Academic Credit,python,Michael Gonzales
+user_1835,55+,Beginner,Upskill in Current Role,python,Ashley Wilson
+user_1836,45-54,Beginner,Hobby,python,Jennifer Harris
+user_1837,45-54,Expert in another field,Hobby,python,Jennifer Martin
+user_1838,35-44,Intermediate,Academic Credit,python,William Jones
+user_1839,35-44,Beginner,Upskill in Current Role,python,James Williams
+user_1840,45-54,Intermediate,Upskill in Current Role,python,John Lewis
+user_1841,35-44,Beginner,Upskill in Current Role,python,Daniel Williams
+user_1842,35-44,Intermediate,Upskill in Current Role,python,John Harris
+user_1843,25-34,Intermediate,Career Change,python,Matthew Martin
+user_1844,25-34,Beginner,Upskill in Current Role,python,Michael Gonzales
+user_1845,55+,Expert in another field,Hobby,python,Mark Smith
+user_1846,35-44,Beginner,Upskill in Current Role,python,Thomas Garcia
+user_1847,35-44,Beginner,Career Change,python,William Garcia
+user_1848,25-34,Beginner,Upskill in Current Role,python,Mark Lee
+user_1849,45-54,Beginner,Career Change,python,Karen Taylor
+user_1850,25-34,Beginner,Career Change,python,Jennifer Anderson
+user_1851,35-44,Beginner,Upskill in Current Role,quantum,Anthony Jackson
+user_1852,25-34,Expert in another field,Hobby,quantum,Joseph Perez
+user_1853,25-34,Beginner,Career Change,quantum,Joseph Thompson
+user_1854,35-44,Intermediate,Career Change,quantum,Linda Ramirez
+user_1855,25-34,Beginner,Career Change,quantum,James Williams
+user_1856,25-34,Advanced,Career Change,quantum,Susan Miller
+user_1857,25-34,Intermediate,Career Change,quantum,David Brown
+user_1858,25-34,Expert in another field,Career Change,quantum,Matthew Hernandez
+user_1859,55+,Expert in another field,Upskill in Current Role,quantum,David Thompson
+user_1860,25-34,Intermediate,Career Change,quantum,Susan Robinson
+user_1861,45-54,Beginner,Hobby,quantum,Mark Thomas
+user_1862,35-44,Beginner,Upskill in Current Role,quantum,Sandra Brown
+user_1863,25-34,Intermediate,Upskill in Current Role,quantum,Christopher Clark
+user_1864,55+,Beginner,Upskill in Current Role,quantum,Sarah Hernandez
+user_1865,35-44,Beginner,Career Change,quantum,Sarah Perez
+user_1866,35-44,Beginner,Career Change,quantum,Patricia Rodriguez
+user_1867,25-34,Beginner,Career Change,quantum,Elizabeth Miller
+user_1868,35-44,Beginner,Upskill in Current Role,quantum,Elizabeth Clark
+user_1869,35-44,Beginner,Career Change,quantum,Anthony Williams
+user_1870,25-34,Beginner,Career Change,quantum,Betty Miller
+user_1871,35-44,Expert in another field,Career Change,quantum,James Moore
+user_1872,55+,Intermediate,Upskill in Current Role,quantum,Matthew Lewis
+user_1873,35-44,Intermediate,Career Change,quantum,Sandra Hernandez
+user_1874,55+,Beginner,Career Change,quantum,Thomas White
+user_1875,45-54,Expert in another field,Career Change,quantum,Jennifer Lewis
+user_1876,45-54,Beginner,Academic Credit,quantum,Joseph Rodriguez
+user_1877,35-44,Beginner,Career Change,quantum,David Hernandez
+user_1878,25-34,Expert in another field,Career Change,quantum,Michael Garcia
+user_1879,35-44,Intermediate,Career Change,quantum,Christopher Taylor
+user_1880,45-54,Expert in another field,Career Change,quantum,Robert Hernandez
+user_1881,35-44,Intermediate,Career Change,quantum,Daniel White
+user_1882,55+,Beginner,Career Change,quantum,Daniel Thompson
+user_1883,55+,Intermediate,Career Change,quantum,John Moore
+user_1884,25-34,Beginner,Career Change,quantum,Michael Gonzales
+user_1885,25-34,Beginner,Career Change,quantum,Sandra White
+user_1886,55+,Beginner,Career Change,quantum,Joseph Smith
+user_1887,45-54,Beginner,Career Change,quantum,Nancy Thompson
+user_1888,35-44,Expert in another field,Career Change,quantum,David Robinson
+user_1889,45-54,Expert in another field,Upskill in Current Role,quantum,William Perez
+user_1890,45-54,Beginner,Upskill in Current Role,quantum,Patricia Williams
+user_1891,35-44,Beginner,Career Change,quantum,David Rodriguez
+user_1892,25-34,Beginner,Career Change,quantum,Mary Martin
+user_1893,35-44,Expert in another field,Upskill in Current Role,quantum,William Jackson
+user_1894,25-34,Intermediate,Career Change,quantum,Sarah Davis
+user_1895,45-54,Intermediate,Hobby,quantum,Christopher Thompson
+user_1896,35-44,Intermediate,Career Change,quantum,Thomas Johnson
+user_1897,35-44,Beginner,Upskill in Current Role,quantum,Michael Wilson
+user_1898,45-54,Expert in another field,Upskill in Current Role,quantum,Jennifer Jones
+user_1899,25-34,Intermediate,Career Change,quantum,Karen Wilson
+user_1900,25-34,Expert in another field,Career Change,quantum,Daniel Miller
+user_1901,45-54,Beginner,Hobby,react,Jessica Miller
+user_1902,45-54,Beginner,Career Change,react,Robert Lewis
+user_1903,55+,Intermediate,Upskill in Current Role,react,Joseph Moore
+user_1904,35-44,Beginner,Career Change,react,John Moore
+user_1905,35-44,Beginner,Career Change,react,Christopher Lopez
+user_1906,35-44,Beginner,Career Change,react,Betty Clark
+user_1907,25-34,Beginner,Career Change,react,William Hernandez
+user_1908,45-54,Beginner,Career Change,react,Anthony Lee
+user_1909,35-44,Expert in another field,Upskill in Current Role,react,Robert Gonzales
+user_1910,25-34,Beginner,Hobby,react,Thomas Sanchez
+user_1911,25-34,Intermediate,Hobby,react,William Sanchez
+user_1912,35-44,Beginner,Career Change,react,Linda Wilson
+user_1913,55+,Intermediate,Career Change,react,Michael Smith
+user_1914,35-44,Beginner,Career Change,react,Jessica Johnson
+user_1915,25-34,Intermediate,Academic Credit,react,Susan Moore
+user_1916,25-34,Intermediate,Career Change,react,Ashley Lee
+user_1917,25-34,Intermediate,Career Change,react,Richard Brown
+user_1918,25-34,Intermediate,Career Change,react,Nancy Clark
+user_1919,35-44,Intermediate,Career Change,react,Linda White
+user_1920,25-34,Beginner,Upskill in Current Role,react,Richard Jones
+user_1921,45-54,Beginner,Upskill in Current Role,react,Patricia Thompson
+user_1922,35-44,Beginner,Career Change,react,Richard Lopez
+user_1923,35-44,Beginner,Career Change,react,Matthew Wilson
+user_1924,35-44,Expert in another field,Career Change,react,Daniel Lopez
+user_1925,35-44,Beginner,Career Change,react,Mary Ramirez
+user_1926,45-54,Beginner,Upskill in Current Role,react,David Thomas
+user_1927,35-44,Expert in another field,Career Change,react,Barbara Gonzales
+user_1928,35-44,Intermediate,Career Change,react,John Brown
+user_1929,35-44,Beginner,Upskill in Current Role,react,Linda Lewis
+user_1930,25-34,Beginner,Career Change,react,Barbara Ramirez
+user_1931,35-44,Intermediate,Career Change,react,Matthew Thompson
+user_1932,45-54,Beginner,Upskill in Current Role,react,Jennifer Williams
+user_1933,25-34,Intermediate,Upskill in Current Role,react,Matthew Jackson
+user_1934,25-34,Expert in another field,Upskill in Current Role,react,Sandra Williams
+user_1935,25-34,Intermediate,Upskill in Current Role,react,Charles Sanchez
+user_1936,45-54,Intermediate,Career Change,react,Robert Brown
+user_1937,35-44,Intermediate,Career Change,react,Linda Robinson
+user_1938,25-34,Beginner,Hobby,react,Matthew Wilson
+user_1939,35-44,Intermediate,Career Change,react,Anthony Jones
+user_1940,25-34,Intermediate,Career Change,react,Richard Johnson
+user_1941,45-54,Intermediate,Career Change,react,James Martinez
+user_1942,35-44,Intermediate,Career Change,react,Jennifer Hernandez
+user_1943,25-34,Intermediate,Career Change,react,Jennifer Hernandez
+user_1944,45-54,Beginner,Hobby,react,Mark Miller
+user_1945,45-54,Intermediate,Upskill in Current Role,react,Anthony Miller
+user_1946,45-54,Beginner,Career Change,react,Anthony Jones
+user_1947,25-34,Beginner,Career Change,react,Ashley Ramirez
+user_1948,45-54,Intermediate,Career Change,react,Christopher Moore
+user_1949,35-44,Beginner,Upskill in Current Role,react,Betty Hernandez
+user_1950,25-34,Beginner,Upskill in Current Role,react,Charles Smith
+user_1951,55+,Beginner,Career Change,robotics,Sarah Johnson
+user_1952,35-44,Beginner,Career Change,robotics,Richard Jones
+user_1953,45-54,Intermediate,Upskill in Current Role,robotics,Mary Anderson
+user_1954,25-34,Beginner,Hobby,robotics,Sarah Gonzales
+user_1955,55+,Intermediate,Upskill in Current Role,robotics,Charles Taylor
+user_1956,25-34,Beginner,Career Change,robotics,David Lewis
+user_1957,45-54,Intermediate,Career Change,robotics,Christopher Lee
+user_1958,35-44,Advanced,Career Change,robotics,Richard Rodriguez
+user_1959,35-44,Expert in another field,Career Change,robotics,Thomas Martin
+user_1960,35-44,Advanced,Career Change,robotics,Barbara Hernandez
+user_1961,25-34,Beginner,Career Change,robotics,Patricia Hernandez
+user_1962,55+,Expert in another field,Career Change,robotics,Patricia Jackson
+user_1963,55+,Intermediate,Career Change,robotics,Ashley Martin
+user_1964,25-34,Expert in another field,Career Change,robotics,Michael Williams
+user_1965,25-34,Expert in another field,Career Change,robotics,Charles Brown
+user_1966,45-54,Beginner,Career Change,robotics,Linda Smith
+user_1967,45-54,Expert in another field,Upskill in Current Role,robotics,Daniel Jackson
+user_1968,55+,Intermediate,Career Change,robotics,Matthew Clark
+user_1969,35-44,Advanced,Career Change,robotics,Daniel Lee
+user_1970,55+,Beginner,Career Change,robotics,Lisa Anderson
+user_1971,35-44,Expert in another field,Upskill in Current Role,robotics,Nancy Williams
+user_1972,45-54,Expert in another field,Career Change,robotics,Sandra Sanchez
+user_1973,25-34,Beginner,Career Change,robotics,Christopher Miller
+user_1974,35-44,Beginner,Career Change,robotics,James Ramirez
+user_1975,25-34,Beginner,Hobby,robotics,Jessica Rodriguez
+user_1976,25-34,Beginner,Career Change,robotics,John Ramirez
+user_1977,35-44,Beginner,Academic Credit,robotics,Sandra Perez
+user_1978,25-34,Expert in another field,Career Change,robotics,Patricia Gonzales
+user_1979,45-54,Beginner,Career Change,robotics,Anthony Wilson
+user_1980,35-44,Intermediate,Upskill in Current Role,robotics,Sandra Moore
+user_1981,45-54,Beginner,Hobby,robotics,Betty Jones
+user_1982,35-44,Beginner,Hobby,robotics,Nancy White
+user_1983,35-44,Beginner,Career Change,robotics,Ashley Miller
+user_1984,35-44,Beginner,Upskill in Current Role,robotics,Joseph Brown
+user_1985,55+,Intermediate,Upskill in Current Role,robotics,David Thompson
+user_1986,45-54,Intermediate,Career Change,robotics,Charles Sanchez
+user_1987,35-44,Beginner,Career Change,robotics,Linda Martin
+user_1988,25-34,Intermediate,Career Change,robotics,Susan Williams
+user_1989,25-34,Expert in another field,Career Change,robotics,Patricia Perez
+user_1990,25-34,Expert in another field,Career Change,robotics,Mark Lopez
+user_1991,35-44,Expert in another field,Career Change,robotics,Mark White
+user_1992,25-34,Beginner,Career Change,robotics,Matthew Perez
+user_1993,55+,Advanced,Upskill in Current Role,robotics,Christopher Clark
+user_1994,35-44,Beginner,Career Change,robotics,Patricia Brown
+user_1995,25-34,Advanced,Career Change,robotics,Robert Ramirez
+user_1996,25-34,Beginner,Upskill in Current Role,robotics,Elizabeth Wilson
+user_1997,35-44,Intermediate,Career Change,robotics,Elizabeth Rodriguez
+user_1998,25-34,Expert in another field,Career Change,robotics,Ashley Lopez
+user_1999,55+,Beginner,Career Change,robotics,Joseph Williams
+user_2000,45-54,Beginner,Career Change,robotics,Sarah Gonzales
+user_2001,25-34,Beginner,Academic Credit,sales,Susan Miller
+user_2002,25-34,Expert in another field,Career Change,sales,Matthew Sanchez
+user_2003,25-34,Beginner,Upskill in Current Role,sales,Joseph Lopez
+user_2004,25-34,Beginner,Career Change,sales,Sarah Miller
+user_2005,35-44,Beginner,Career Change,sales,William Rodriguez
+user_2006,25-34,Advanced,Career Change,sales,Matthew Thompson
+user_2007,35-44,Beginner,Career Change,sales,Michael Anderson
+user_2008,45-54,Intermediate,Upskill in Current Role,sales,Sandra Anderson
+user_2009,25-34,Beginner,Career Change,sales,Mark Thompson
+user_2010,35-44,Intermediate,Career Change,sales,James Miller
+user_2011,25-34,Advanced,Upskill in Current Role,sales,Barbara Garcia
+user_2012,55+,Intermediate,Upskill in Current Role,sales,Lisa Gonzales
+user_2013,35-44,Expert in another field,Career Change,sales,Barbara Martinez
+user_2014,35-44,Beginner,Career Change,sales,Christopher Perez
+user_2015,25-34,Beginner,Career Change,sales,Mary Thomas
+user_2016,55+,Beginner,Upskill in Current Role,sales,Jennifer Johnson
+user_2017,35-44,Beginner,Career Change,sales,William Martin
+user_2018,25-34,Beginner,Academic Credit,sales,Richard Robinson
+user_2019,45-54,Beginner,Hobby,sales,Mary Robinson
+user_2020,35-44,Beginner,Career Change,sales,Jessica Williams
+user_2021,35-44,Advanced,Career Change,sales,Robert Anderson
+user_2022,45-54,Intermediate,Upskill in Current Role,sales,Jennifer Taylor
+user_2023,25-34,Intermediate,Career Change,sales,Charles Lewis
+user_2024,35-44,Intermediate,Career Change,sales,William Taylor
+user_2025,35-44,Beginner,Upskill in Current Role,sales,William Martin
+user_2026,25-34,Beginner,Upskill in Current Role,sales,John Perez
+user_2027,55+,Expert in another field,Career Change,sales,Lisa White
+user_2028,35-44,Beginner,Hobby,sales,Linda Lewis
+user_2029,55+,Beginner,Career Change,sales,Betty Jackson
+user_2030,25-34,Expert in another field,Career Change,sales,John Lewis
+user_2031,25-34,Intermediate,Career Change,sales,Sarah Harris
+user_2032,55+,Beginner,Career Change,sales,David Ramirez
+user_2033,35-44,Beginner,Upskill in Current Role,sales,Patricia Ramirez
+user_2034,25-34,Intermediate,Hobby,sales,Jennifer Rodriguez
+user_2035,35-44,Beginner,Career Change,sales,Mary Moore
+user_2036,25-34,Beginner,Hobby,sales,Daniel Miller
+user_2037,35-44,Beginner,Upskill in Current Role,sales,Barbara Lewis
+user_2038,35-44,Beginner,Career Change,sales,James Thomas
+user_2039,55+,Beginner,Upskill in Current Role,sales,Barbara Harris
+user_2040,25-34,Intermediate,Career Change,sales,Nancy Lewis
+user_2041,25-34,Beginner,Upskill in Current Role,sales,Michael Harris
+user_2042,25-34,Expert in another field,Career Change,sales,Patricia Gonzales
+user_2043,25-34,Beginner,Upskill in Current Role,sales,Jessica Taylor
+user_2044,25-34,Beginner,Hobby,sales,James Lewis
+user_2045,35-44,Intermediate,Career Change,sales,Betty Johnson
+user_2046,35-44,Beginner,Academic Credit,sales,Elizabeth Harris
+user_2047,45-54,Beginner,Career Change,sales,Barbara Davis
+user_2048,55+,Beginner,Career Change,sales,Jennifer Clark
+user_2049,55+,Beginner,Career Change,sales,Sarah Garcia
+user_2050,45-54,Beginner,Upskill in Current Role,sales,Ashley Brown
+user_2051,25-34,Intermediate,Career Change,sre,Linda Taylor
+user_2052,55+,Beginner,Upskill in Current Role,sre,Christopher Davis
+user_2053,25-34,Beginner,Career Change,sre,Mary Clark
+user_2054,25-34,Intermediate,Career Change,sre,Karen Harris
+user_2055,25-34,Intermediate,Career Change,sre,Jennifer Davis
+user_2056,25-34,Expert in another field,Career Change,sre,Patricia Martin
+user_2057,35-44,Intermediate,Career Change,sre,Robert Robinson
+user_2058,25-34,Intermediate,Upskill in Current Role,sre,William Clark
+user_2059,45-54,Advanced,Career Change,sre,Robert Clark
+user_2060,35-44,Beginner,Career Change,sre,Nancy Jones
+user_2061,25-34,Intermediate,Career Change,sre,Matthew Davis
+user_2062,25-34,Beginner,Career Change,sre,Daniel Sanchez
+user_2063,45-54,Intermediate,Career Change,sre,John Harris
+user_2064,35-44,Intermediate,Upskill in Current Role,sre,Charles Jackson
+user_2065,35-44,Intermediate,Upskill in Current Role,sre,Matthew Sanchez
+user_2066,45-54,Beginner,Career Change,sre,Linda Harris
+user_2067,25-34,Beginner,Career Change,sre,Jennifer Anderson
+user_2068,35-44,Beginner,Hobby,sre,Christopher Hernandez
+user_2069,25-34,Beginner,Upskill in Current Role,sre,Daniel Taylor
+user_2070,45-54,Beginner,Career Change,sre,Anthony Ramirez
+user_2071,35-44,Beginner,Upskill in Current Role,sre,Matthew White
+user_2072,45-54,Intermediate,Career Change,sre,David Davis
+user_2073,35-44,Intermediate,Career Change,sre,Lisa White
+user_2074,45-54,Intermediate,Upskill in Current Role,sre,David Lopez
+user_2075,35-44,Intermediate,Career Change,sre,John Garcia
+user_2076,25-34,Intermediate,Hobby,sre,Betty Jones
+user_2077,45-54,Intermediate,Career Change,sre,Elizabeth Sanchez
+user_2078,25-34,Intermediate,Upskill in Current Role,sre,Sandra Lee
+user_2079,35-44,Advanced,Career Change,sre,Ashley Hernandez
+user_2080,35-44,Beginner,Career Change,sre,Anthony Lewis
+user_2081,25-34,Beginner,Hobby,sre,Sandra Perez
+user_2082,25-34,Beginner,Upskill in Current Role,sre,Karen Smith
+user_2083,25-34,Beginner,Career Change,sre,Thomas Harris
+user_2084,35-44,Expert in another field,Career Change,sre,Sandra White
+user_2085,45-54,Expert in another field,Hobby,sre,Sandra Brown
+user_2086,45-54,Beginner,Hobby,sre,Mark Taylor
+user_2087,25-34,Intermediate,Upskill in Current Role,sre,Jessica Lewis
+user_2088,25-34,Beginner,Career Change,sre,James Hernandez
+user_2089,55+,Intermediate,Career Change,sre,John Jones
+user_2090,25-34,Beginner,Career Change,sre,Thomas Perez
+user_2091,25-34,Beginner,Career Change,sre,Mary Brown
+user_2092,45-54,Intermediate,Career Change,sre,David Williams
+user_2093,55+,Intermediate,Career Change,sre,Lisa Clark
+user_2094,35-44,Beginner,Career Change,sre,John Gonzales
+user_2095,55+,Beginner,Career Change,sre,David Garcia
+user_2096,35-44,Intermediate,Career Change,sre,Mary Perez
+user_2097,35-44,Beginner,Upskill in Current Role,sre,Matthew Johnson
+user_2098,25-34,Intermediate,Career Change,sre,Betty Jackson
+user_2099,25-34,Expert in another field,Career Change,sre,Karen Robinson
+user_2100,35-44,Beginner,Career Change,sre,Thomas Clark
+user_2101,35-44,Intermediate,Academic Credit,uiux,Richard Thompson
+user_2102,45-54,Expert in another field,Hobby,uiux,James Thomas
+user_2103,45-54,Beginner,Career Change,uiux,Jennifer Johnson
+user_2104,35-44,Intermediate,Hobby,uiux,Joseph Clark
+user_2105,25-34,Beginner,Career Change,uiux,Richard Johnson
+user_2106,55+,Expert in another field,Career Change,uiux,Michael White
+user_2107,25-34,Intermediate,Career Change,uiux,Thomas Jones
+user_2108,35-44,Expert in another field,Career Change,uiux,Anthony Brown
+user_2109,25-34,Intermediate,Career Change,uiux,Susan Smith
+user_2110,35-44,Expert in another field,Career Change,uiux,Lisa Davis
+user_2111,25-34,Intermediate,Career Change,uiux,Richard Garcia
+user_2112,35-44,Beginner,Upskill in Current Role,uiux,Elizabeth Harris
+user_2113,35-44,Intermediate,Academic Credit,uiux,Patricia Lee
+user_2114,25-34,Intermediate,Upskill in Current Role,uiux,Linda Jones
+user_2115,55+,Beginner,Career Change,uiux,Mark Hernandez
+user_2116,35-44,Intermediate,Upskill in Current Role,uiux,Susan Hernandez
+user_2117,25-34,Beginner,Career Change,uiux,Susan Robinson
+user_2118,35-44,Beginner,Upskill in Current Role,uiux,Thomas Clark
+user_2119,45-54,Expert in another field,Upskill in Current Role,uiux,Matthew Brown
+user_2120,45-54,Beginner,Career Change,uiux,Joseph Hernandez
+user_2121,25-34,Intermediate,Hobby,uiux,Charles Williams
+user_2122,25-34,Beginner,Career Change,uiux,Ashley Taylor
+user_2123,35-44,Beginner,Academic Credit,uiux,Betty Moore
+user_2124,45-54,Expert in another field,Upskill in Current Role,uiux,James Martin
+user_2125,35-44,Beginner,Upskill in Current Role,uiux,Nancy Hernandez
+user_2126,35-44,Intermediate,Career Change,uiux,Michael Perez
+user_2127,25-34,Beginner,Career Change,uiux,Barbara Jones
+user_2128,25-34,Intermediate,Career Change,uiux,Mary Smith
+user_2129,45-54,Beginner,Career Change,uiux,Lisa Ramirez
+user_2130,35-44,Beginner,Career Change,uiux,Linda Lee
+user_2131,45-54,Expert in another field,Upskill in Current Role,uiux,Susan Martin
+user_2132,35-44,Intermediate,Upskill in Current Role,uiux,Nancy Jackson
+user_2133,25-34,Intermediate,Career Change,uiux,Nancy Perez
+user_2134,35-44,Intermediate,Upskill in Current Role,uiux,Charles Lewis
+user_2135,35-44,Beginner,Upskill in Current Role,uiux,Matthew Lopez
+user_2136,25-34,Intermediate,Upskill in Current Role,uiux,Sarah Thompson
+user_2137,45-54,Beginner,Hobby,uiux,Christopher Lee
+user_2138,35-44,Beginner,Career Change,uiux,Jessica Rodriguez
+user_2139,45-54,Beginner,Career Change,uiux,Nancy Rodriguez
+user_2140,55+,Beginner,Career Change,uiux,Thomas Gonzales
+user_2141,25-34,Beginner,Career Change,uiux,Patricia Harris
+user_2142,45-54,Intermediate,Career Change,uiux,Elizabeth Wilson
+user_2143,25-34,Beginner,Career Change,uiux,Joseph Jackson
+user_2144,25-34,Beginner,Career Change,uiux,Patricia Williams
+user_2145,45-54,Intermediate,Academic Credit,uiux,Anthony Lopez
+user_2146,25-34,Beginner,Career Change,uiux,Anthony Lewis
+user_2147,25-34,Beginner,Career Change,uiux,Susan White
+user_2148,35-44,Beginner,Hobby,uiux,Joseph Smith
+user_2149,45-54,Intermediate,Upskill in Current Role,uiux,William Thompson
+user_2150,25-34,Beginner,Career Change,uiux,Matthew White
+user_2151,35-44,Beginner,Career Change,video_production,Nancy Rodriguez
+user_2152,25-34,Beginner,Upskill in Current Role,video_production,Patricia Hernandez
+user_2153,35-44,Expert in another field,Career Change,video_production,Mary Ramirez
+user_2154,25-34,Beginner,Upskill in Current Role,video_production,Jennifer Davis
+user_2155,25-34,Beginner,Hobby,video_production,Patricia Sanchez
+user_2156,55+,Intermediate,Career Change,video_production,Barbara Jones
+user_2157,25-34,Beginner,Career Change,video_production,David Ramirez
+user_2158,55+,Expert in another field,Career Change,video_production,John Jackson
+user_2159,45-54,Beginner,Career Change,video_production,Daniel Gonzales
+user_2160,35-44,Beginner,Career Change,video_production,Nancy Sanchez
+user_2161,25-34,Beginner,Career Change,video_production,Mary Martinez
+user_2162,25-34,Beginner,Academic Credit,video_production,Daniel Rodriguez
+user_2163,45-54,Advanced,Upskill in Current Role,video_production,Matthew Garcia
+user_2164,25-34,Beginner,Career Change,video_production,Elizabeth Anderson
+user_2165,35-44,Intermediate,Career Change,video_production,Anthony Lee
+user_2166,25-34,Expert in another field,Upskill in Current Role,video_production,Linda Wilson
+user_2167,35-44,Intermediate,Upskill in Current Role,video_production,Mark Thompson
+user_2168,35-44,Beginner,Career Change,video_production,Matthew Martinez
+user_2169,55+,Intermediate,Upskill in Current Role,video_production,Anthony Davis
+user_2170,45-54,Expert in another field,Career Change,video_production,Robert Ramirez
+user_2171,25-34,Beginner,Academic Credit,video_production,Daniel Lewis
+user_2172,25-34,Beginner,Upskill in Current Role,video_production,Christopher White
+user_2173,25-34,Beginner,Hobby,video_production,William White
+user_2174,35-44,Advanced,Upskill in Current Role,video_production,Richard Smith
+user_2175,25-34,Expert in another field,Career Change,video_production,Sandra Williams
+user_2176,25-34,Intermediate,Career Change,video_production,Michael Martinez
+user_2177,35-44,Expert in another field,Career Change,video_production,Daniel Taylor
+user_2178,35-44,Intermediate,Hobby,video_production,Susan Anderson
+user_2179,35-44,Intermediate,Career Change,video_production,Mark Miller
+user_2180,45-54,Intermediate,Career Change,video_production,Mary Lee
+user_2181,25-34,Expert in another field,Career Change,video_production,Betty Clark
+user_2182,45-54,Beginner,Upskill in Current Role,video_production,William Harris
+user_2183,25-34,Intermediate,Upskill in Current Role,video_production,Lisa Taylor
+user_2184,35-44,Beginner,Upskill in Current Role,video_production,Lisa Jones
+user_2185,25-34,Intermediate,Upskill in Current Role,video_production,Michael Johnson
+user_2186,55+,Beginner,Career Change,video_production,Lisa Martinez
+user_2187,45-54,Beginner,Career Change,video_production,Lisa Robinson
+user_2188,35-44,Beginner,Upskill in Current Role,video_production,Betty Smith
+user_2189,55+,Intermediate,Career Change,video_production,Lisa Anderson
+user_2190,25-34,Intermediate,Career Change,video_production,Charles Ramirez
+user_2191,25-34,Beginner,Career Change,video_production,Anthony Wilson
+user_2192,25-34,Intermediate,Career Change,video_production,Jessica Jones
+user_2193,35-44,Advanced,Career Change,video_production,Joseph Clark
+user_2194,45-54,Expert in another field,Career Change,video_production,Anthony Robinson
+user_2195,35-44,Beginner,Career Change,video_production,Christopher Gonzales
+user_2196,25-34,Beginner,Hobby,video_production,Linda Williams
+user_2197,35-44,Advanced,Career Change,video_production,Jessica Lewis
+user_2198,55+,Intermediate,Career Change,video_production,Karen Johnson
+user_2199,35-44,Beginner,Career Change,video_production,David Hernandez
+user_2200,25-34,Intermediate,Hobby,video_production,Joseph Clark
+user_2201,25-34,Intermediate,Academic Credit,webdev,David Anderson
+user_2202,35-44,Intermediate,Career Change,webdev,Patricia Martin
+user_2203,25-34,Beginner,Career Change,webdev,Robert Anderson
+user_2204,35-44,Beginner,Upskill in Current Role,webdev,Matthew Martin
+user_2205,25-34,Advanced,Upskill in Current Role,webdev,Nancy Garcia
+user_2206,45-54,Expert in another field,Hobby,webdev,Susan Rodriguez
+user_2207,35-44,Beginner,Upskill in Current Role,webdev,Susan Harris
+user_2208,55+,Advanced,Hobby,webdev,Ashley Sanchez
+user_2209,45-54,Beginner,Academic Credit,webdev,Susan Harris
+user_2210,35-44,Expert in another field,Academic Credit,webdev,Richard Moore
+user_2211,35-44,Beginner,Career Change,webdev,Linda Davis
+user_2212,35-44,Beginner,Upskill in Current Role,webdev,Lisa Lee
+user_2213,45-54,Beginner,Upskill in Current Role,webdev,Ashley Williams
+user_2214,45-54,Expert in another field,Career Change,webdev,William Moore
+user_2215,45-54,Beginner,Career Change,webdev,Betty Smith
+user_2216,45-54,Expert in another field,Career Change,webdev,Barbara Martin
+user_2217,35-44,Expert in another field,Upskill in Current Role,webdev,Joseph Rodriguez
+user_2218,55+,Intermediate,Career Change,webdev,Karen Martinez
+user_2219,45-54,Intermediate,Career Change,webdev,Betty Garcia
+user_2220,25-34,Beginner,Upskill in Current Role,webdev,Mary Smith
+user_2221,25-34,Advanced,Career Change,webdev,Thomas Thompson
+user_2222,25-34,Intermediate,Career Change,webdev,Robert Rodriguez
+user_2223,25-34,Beginner,Career Change,webdev,William Anderson
+user_2224,55+,Intermediate,Upskill in Current Role,webdev,Betty Anderson
+user_2225,35-44,Intermediate,Career Change,webdev,Sarah Martin
+user_2226,35-44,Beginner,Career Change,webdev,John Robinson
+user_2227,35-44,Intermediate,Career Change,webdev,Daniel Davis
+user_2228,25-34,Beginner,Career Change,webdev,Charles Sanchez
+user_2229,55+,Beginner,Career Change,webdev,Charles Johnson
+user_2230,35-44,Intermediate,Career Change,webdev,Elizabeth Jones
+user_2231,25-34,Expert in another field,Upskill in Current Role,webdev,Jessica Wilson
+user_2232,35-44,Beginner,Career Change,webdev,Sandra Lee
+user_2233,45-54,Intermediate,Career Change,webdev,Sandra Anderson
+user_2234,35-44,Beginner,Hobby,webdev,Jennifer Clark
+user_2235,25-34,Intermediate,Career Change,webdev,Nancy Martin
+user_2236,35-44,Expert in another field,Upskill in Current Role,webdev,Joseph Wilson
+user_2237,45-54,Beginner,Career Change,webdev,Michael Jones
+user_2238,55+,Expert in another field,Upskill in Current Role,webdev,Elizabeth Brown
+user_2239,25-34,Beginner,Career Change,webdev,Sarah Sanchez
+user_2240,25-34,Beginner,Career Change,webdev,Robert Garcia
+user_2241,25-34,Intermediate,Career Change,webdev,Linda Rodriguez
+user_2242,25-34,Expert in another field,Career Change,webdev,David Lee
+user_2243,35-44,Expert in another field,Career Change,webdev,Sarah Williams
+user_2244,45-54,Beginner,Career Change,webdev,David Smith
+user_2245,25-34,Intermediate,Career Change,webdev,Charles Harris
+user_2246,55+,Beginner,Career Change,webdev,Susan Anderson
+user_2247,25-34,Intermediate,Career Change,webdev,William Lewis
+user_2248,35-44,Intermediate,Upskill in Current Role,webdev,John Williams
+user_2249,35-44,Beginner,Career Change,webdev,Sandra Anderson
+user_2250,25-34,Expert in another field,Upskill in Current Role,webdev,Sandra Smith
+user_dbaf71ea,18-24,Beginner,Skill Acquisition,video_production,Learner_dbaf71ea
+user_6db8216d,25-34,Intermediate,Upskill in Current Role,ar_vr,Learner_6db8216d
+user_c4a7069d,25-34,Beginner,Upskill in Current Role,ar_vr,Learner_c4a7069d
+user_70ea5fae,18-24,Beginner,Career Change,artificialintelligence,Learner_70ea5fae
+user_613a3159,25-34,Beginner,Hobby,api_development,Learner_613a3159
+user_6324c840,18-24,Beginner,Upskill in Current Role,go_lang,Learner_6324c840

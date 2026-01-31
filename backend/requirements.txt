@@ -1,0 +1,38 @@
+# Core Data Science & Machine Learning
+pandas
+numpy<2.0        # Allow newer numpy if needed for Python 3.13, but keep it compatible if possible.
+scikit-learn
+
+# Visualization
+matplotlib
+seaborn
+
+# Notebooks for Development
+jupyterlab
+
+# Recommendation Engine Components
+scikit-surprise       # For SVD Collaborative Filtering
+sentence-transformers # For NLP-based content embeddings
+
+# Ranking Models for Hybrid System
+xgboost
+lightgbm
+catboost
+
+# Explainable AI (XAI)
+shap
+
+# Graph Database Driver
+neo4j
+
+# API Backend
+fastapi
+uvicorn[standard]
+
+# Utilities
+requests              # For the UI to call the API
+python-dotenv         # For managing environment variables (good practice)
+
+# Scraping
+selenium              # Core web scraping engine
+webdriver-manager     # For automatic browser driver management

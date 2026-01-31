@@ -1,0 +1,74 @@
+@import url('https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Inter:wght@300;400;500;600&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 0 0% 100%;
+    --foreground: 222.2 84% 4.9%;
+    --primary: 240 5.9% 10%;
+    --primary-foreground: 0 0% 98%;
+    --border: 214.3 31.8% 91.4%;
+    --input: 214.3 31.8% 91.4%;
+    --ring: 240 5.9% 10%;
+
+    --white: #ffffff;
+    --black: #000000;
+    --transparent: transparent;
+
+    /* Aurora Colors - Light Mode */
+    --aurora-1: #3b82f6;
+    /* Blue 500 */
+    --aurora-2: #a5b4fc;
+    /* Indigo 300 */
+    --aurora-3: #93c5fd;
+    /* Blue 300 */
+    --aurora-4: #ddd6fe;
+    /* Violet 200 */
+    --aurora-5: #60a5fa;
+    /* Blue 400 */
+  }
+
+  .dark {
+    --background: 240 30% 2%;
+    /* Deep Midnight Blue-Black */
+    --foreground: 0 0% 98%;
+    --primary: 0 0% 98%;
+    --primary-foreground: 240 30% 2%;
+    --border: 240 5% 15%;
+    --input: 240 5% 15%;
+    --ring: 0 0% 100%;
+
+    --white: #ffffff;
+    --black: #000000;
+    --transparent: transparent;
+
+    /* Aurora Colors - Dark Mode (Perfectly Matches Reference Image) */
+    --aurora-1: #0ea5e9;
+    /* Sky Blue */
+    --aurora-2: #1e40af;
+    /* Deep Blue */
+    --aurora-3: #3730a3;
+    /* Indigo */
+    --aurora-4: #075985;
+    /* Steel Blue */
+    --aurora-5: #312e81;
+    /* Midnight Indigo */
+  }
+
+  body {
+    @apply bg-background text-foreground transition-colors duration-300 ease-in-out;
+  }
+}
+
+@layer utilities {
+  .perspective-1000 {
+    perspective: 1000px;
+  }
+
+  .perspective-2000 {
+    perspective: 2000px;
+  }
+}

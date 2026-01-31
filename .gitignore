@@ -1,0 +1,29 @@
+# Virtual Environment
+venv/
+.venv
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Environment Variables 
+.env
+.env.local
+.env.production
+.env.development
+backend/.env
+frontend/.env
+frontend/.env.local
+frontend/.env.production
+
+# Data & Model Artifacts
+data/raw/
+data/processed/
+src/models/*.pkl
+src/models/*.npy
+.ipynb_checkpoints/
+
+# IDE / OS specific
+.vscode/
+.idea/
+*.DS_Store
